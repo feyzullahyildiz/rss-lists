@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"Cageside Seats","url":"https://www.cagesideseats.com/rss/index.xml"},
+{"name":"eWrestlingNews.com","url":"https://www.ewrestlingnews.com/feed"},
+{"name":"Fightful","url":"https://www.fightful.com/rss.xml"},
+{"name":"Google News – AEW","url":"https://news.google.com/rss/search?q=AEW&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – NJPW","url":"https://news.google.com/rss/search?q=NJPW&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – NXT","url":"https://news.google.com/rss/search?q=NXT&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – professional wrestling","url":"https://news.google.com/rss/search?q=professional+wrestling&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – TNA","url":"https://news.google.com/rss/search?q=TNA&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – WWE","url":"https://news.google.com/rss/search?q=WWE&hl=en-US&gl=US&ceid=US:en"},
+{"name":"ITR Wrestling","url":"https://itrwrestling.com/feed/"},
+{"name":"POST Wrestling","url":"https://www.postwrestling.com/feed/"},
+{"name":"Pro Wrestling Dot Net","url":"https://prowrestling.net/site/feed/"},
+{"name":"Pro Wrestling Torch","url":"https://www.pwtorch.com/site/feed/"},
+{"name":"PWMania","url":"https://www.pwmania.com/feed"},
+{"name":"Rajah.com","url":"https://rajah.com/node/feed"},
+{"name":"Sports Illustrated – The Takedown On","url":"https://www.si.com/fannation/wrestling/feed"},
+{"name":"WhatCulture.com","url":"https://whatculture.com/wwe/feed"},
+{"name":"Wrestlezone","url":"https://www.wrestlezone.com/feed"},
+{"name":"Wrestling Inc","url":"https://www.wrestlinginc.com/feed/"},
+{"name":"Wrestling News","url":"https://wrestlingnews.co/feed/"},
+{"name":"WWE News, WWE Results, AEW News, AEW…","url":"https://www.wrestleview.com/feed/"}
+]}

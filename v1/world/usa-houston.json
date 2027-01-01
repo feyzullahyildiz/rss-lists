@@ -1,0 +1,17 @@
+{"version":1,"feeds":[
+{"name":"ABC13","url":"https://abc13.com/feed"},
+{"name":"CW39 Houston","url":"https://cw39.com/feed/"},
+{"name":"DefenderNetwork.com","url":"https://defendernetwork.com/feed/"},
+{"name":"Eater Houston","url":"https://houston.eater.com/rss/index.xml"},
+{"name":"FOX 26 Houston – & Breaking News","url":"https://www.fox26houston.com/rss.xml"},
+{"name":"Houston Chronicle","url":"https://www.chron.com/rss/feed/News-270.php"},
+{"name":"Houston Press","url":"https://www.houstonpress.com/feed"},
+{"name":"Houston Public Media","url":"https://www.houstonpublicmedia.org/feed/"},
+{"name":"Houston Strategies","url":"http://houstonstrategies.blogspot.com/feeds/posts/default"},
+{"name":"Houstonia Magazine","url":"https://www.houstoniamag.com/feed/"},
+{"name":"KPRC Click2Houston – Entertainment","url":"https://www.click2houston.com/arc/outboundfeeds/rss/category/entertainment/?outputType=xml&size=10"},
+{"name":"KPRC Click2Houston – Local","url":"https://www.click2houston.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml&size=10"},
+{"name":"KPRC Click2Houston – Sports","url":"https://www.click2houston.com/arc/outboundfeeds/rss/category/sports/?outputType=xml&size=10"},
+{"name":"PaperCity Magazine","url":"https://www.papercitymag.com/feed/"},
+{"name":"The Texas Tribune – Houston","url":"https://www.texastribune.org/tag/houston/feed/"}
+]}

@@ -1,0 +1,21 @@
+{"version":1,"feeds":[
+{"name":"Google News – austin biz journal","url":"https://news.google.com/rss/search?q=austin%20biz%20journal&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: atxtoday","url":"https://news.google.com/rss/search?q=source%3A%20atxtoday&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austin eater","url":"https://news.google.com/rss/search?q=source%3A%20austin%20eater&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austin montly","url":"https://news.google.com/rss/search?q=source%3A%20austin%20montly&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austin statesman","url":"https://news.google.com/rss/search?q=source%3A%20austin%20statesman&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austin tx","url":"https://news.google.com/rss/search?q=source%3A%20austin%20tx&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austinot","url":"https://news.google.com/rss/search?q=source%3A%20%22austinot%22&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: austintexas.gov","url":"https://news.google.com/rss/search?q=source%3A%20%22austintexas.gov%22&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: cbs austin","url":"https://news.google.com/rss/search?q=source%3A%20cbs%20austin&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: community impact…","url":"https://news.google.com/rss/search?q=source%3A%20community%20impact%20austin&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: culturemap austin","url":"https://news.google.com/rss/search?q=source%3A%20%22culturemap%20austin%22&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: kvue","url":"https://news.google.com/rss/search?q=source%3A%20kvue&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – source: texas standard","url":"https://news.google.com/rss/search?q=source%3A%20texas%20standard&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"KXAN Austin","url":"https://www.kxan.com/feed"},
+{"name":"Texas Longhorns","url":"https://texaslonghorns.com/rss?path=general"},
+{"name":"Texas Public Radio","url":"https://www.tpr.org/index.rss"},
+{"name":"The Austin Chronicle","url":"http://austinchronicle.com/feed"},
+{"name":"The New York Times – Texas","url":"https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/topic/destination/texas/rss.xml"},
+{"name":"The Texas Observer","url":"https://www.texasobserver.org/feed/"}
+]}

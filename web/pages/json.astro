@@ -1,0 +1,108 @@
+---
+/* "JSON adresleri" sayfası. */
+import "../docs.css";
+import { files, inside, isSection, lists, pages, PUBLISHED } from "../lib/data.js";
+import { DOCS as t } from "../lib/docs-text.js";
+import { fold } from "../lib/fold.js";
+import Layout from "../lib/Layout.astro";
+import T from "../lib/T.astro";
+import { text } from "../lib/text.js";
+
+/** Dosyası olan bütün klasörler, üst klasörleriyle. */
+const rowsOf = (list) => pages
+  .filter(({ trail }) => trail.length > 1 && trail[0] === list && trail.at(-1).file)
+  .map(({ trail }) => {
+    const c = trail.at(-1);
+    return { trail: trail.slice(1), file: c.file, count: files[c.file].feeds?.length ?? c.count, words: fold([...trail.slice(1).flatMap((n) => Object.values(n.name)), c.file].join(" ")) };
+  })
+  .sort((a, b) => (list.id === "world" ? a.trail.map((n) => n.name.tr).join(" / ").localeCompare(b.trail.map((n) => n.name.tr).join(" / "), "tr") : 0));
+
+const world = lists.find((l) => l.id === "world"), countries = inside(world).categories[0];
+const country = inside(countries).categories.find((c) => c.file && !isSection(c)), turkey = files["world/turkey.json"];
+const short = (name) => ({ tr: name.tr, en: name.en, "…": "…" });
+const show = (o) => JSON.stringify(o, null, 2).replaceAll('"…": "…"', "…");
+const shapes = [
+  ["index.json", { version: 1, lists: [{ ...world, name: short(world.name), about: short(world.about) }] }],
+  ["world.json", { version: 1, categories: [{ id: countries.id, name: short(countries.name), count: countries.count, categories: [{ ...country, name: short(country.name), categories: undefined }] }] }],
+  ["world/turkey.json", { ...turkey, feeds: turkey.feeds.slice(0, 2) }],
+];
+const code = `const base = "<b data-base>${PUBLISHED}v1/</b>";
+const get = (file) => fetch(base + file).then((r) => r.json());
+
+const { lists } = await get("index.json");
+lists.forEach((l) => console.log(l.name.en, l.file));
+
+const { feeds } = await get("world/turkey.json");
+feeds.forEach((f) => console.log(f.name, f.url));`.replaceAll("=>", "=&gt;");
+---
+<Layout title={text("json")} root="../" page="json">
+  <main id="docs">
+    <T as="h1" text={t.title} />
+    <T as="p" class="lead" text={t.intro} />
+
+    <T as="h2" text={t.start} />
+    <div class="start">
+      <a href="../v1/index.json" target="_blank" data-absolute>{PUBLISHED}v1/index.json</a>
+      <T as="button" class="copy" text={t.copy} data-done={JSON.stringify(t.copied)} />
+    </div>
+    <T as="p" text={t.startText} />
+
+    <T as="h2" text={t.lists} />
+    <ul class="files">
+      {lists.map((l) => (
+        <li>
+          <span class="what"><T as="b" text={l.name} /><T as="small" text={l.about} /></span>
+          <T class="num" text={text("sources")} n={l.count} />
+          <a href={`../v1/${l.file}`} target="_blank" dir="ltr">{l.file}</a>
+          <T as="button" class="copy" text={t.copy} data-done={JSON.stringify(t.copied)} />
+        </li>
+      ))}
+    </ul>
+
+    <T as="h2" text={t.all} />
+    <T as="p" text={t.allText} />
+    <input id="search" type="search" autocomplete="off" data-i18n-label={JSON.stringify(t.search)} placeholder={t.search.tr} aria-label={t.search.tr} />
+    <T as="p" id="none" text={t.none} hidden />
+    {lists.map((l) => {
+      const rows = rowsOf(l);
+      return (
+        <details>
+          <summary><T text={l.name} /> <T class="num" text={{ en: "#" }} n={rows.length} /></summary>
+          <ul class="files">
+            {rows.map((r) => (
+              <li data-words={r.words}>
+                <span class="what">{r.trail.map((n, i) => <>{i > 0 && <i> / </i>}<T as={i < r.trail.length - 1 ? "i" : "span"} text={n.name} /></>)}</span>
+                <T class="num" text={text("sources")} n={r.count} />
+                <a href={`../v1/${r.file}`} target="_blank" dir="ltr">{r.file}</a>
+                <T as="button" class="copy" text={t.copy} data-done={JSON.stringify(t.copied)} />
+              </li>
+            ))}
+          </ul>
+        </details>
+      );
+    })}
+
+    <T as="h2" text={t.code} />
+    <pre><code set:html={code} /></pre>
+
+    <T as="h2" text={t.shape} />
+    <div class="shapes">
+      {shapes.map(([file, sample], i) => (
+        <figure><figcaption><T text={t.shapes[i]} /> <code>{file}</code></figcaption><pre><code>{show(sample)}</code></pre></figure>
+      ))}
+    </div>
+    <dl>{t.fields.map(([field, about]) => <><dt><code>{field.en}</code></dt><T as="dd" text={about} /></>)}</dl>
+
+    <T as="h2" text={t.tips} />
+    <ul class="tips">{t.tipList.map((x) => <T as="li" text={x} />)}</ul>
+
+    <T as="h2" text={t.credits} />
+    <ul class="tips">
+      {lists.map((l) => <li><T as="b" text={l.name} />: {l.sourceUrl ? <><a href={l.sourceUrl} target="_blank" rel="noreferrer">{l.source}</a>, {l.license}</> : <T text={t.own} />}</li>)}
+    </ul>
+    <T as="p" text={t.creditsText} />
+  </main>
+  <script>
+    import "../docs.js";
+  </script>
+</Layout>

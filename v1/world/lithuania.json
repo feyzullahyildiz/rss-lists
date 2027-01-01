@@ -1,0 +1,20 @@
+{"version":1,"feeds":[
+{"name":"Bernardinai.lt","url":"https://www.bernardinai.lt/feed/"},
+{"name":"Dainavos žodis","url":"https://www.dainavoszodis.lt/feed/"},
+{"name":"Delfi","url":"https://feed.delfi.lt/v2/articles/6?format=rss"},
+{"name":"fm99.lt","url":"https://fm99.lt/feed/"},
+{"name":"Gargždai","url":"https://gargzdai.lt/feed/"},
+{"name":"Gimtasis Rokiškis","url":"https://grokiskis.lt/feed"},
+{"name":"Google News – Populiariausios naujienos","url":"https://news.google.com/rss?hl=lt&gl=LT&ceid=LT:lt"},
+{"name":"Gyvenimas","url":"https://www.gyvenimas.eu/feed/"},
+{"name":"Jonavos NAUJIENOS","url":"https://www.jonavosnaujienos.lt/feed/"},
+{"name":"Lietuvos mokslininkų sąjunga","url":"https://lms.lt/feed/"},
+{"name":"LRT","url":"https://www.lrt.lt/?rss"},
+{"name":"Lrytas.lt","url":"https://www.lrytas.lt/rss.xml"},
+{"name":"Mokslo Lietuva","url":"https://mokslolietuva.lt/feed/"},
+{"name":"Suvalkietis","url":"https://www.suvalkietis.lt/feed/"},
+{"name":"Tie 2","url":"https://tie2.lt/feed/"},
+{"name":"Vakarų ekspresas","url":"https://www.ve.lt/rss"},
+{"name":"vz.lt","url":"https://www.vz.lt/rss"},
+{"name":"www.technologijos.lt","url":"http://feeds2.feedburner.com/technologijos-visos-publikacijos"}
+]}

@@ -1,0 +1,22 @@
+{"version":1,"feeds":[
+{"name":"Alle Meldungen Baden-Württemberg","url":"https://www.baden-wuerttemberg.de/de/service/rss/xml/rss-alle-meldungen"},
+{"name":"DER SPIEGEL – Baden-Württemberg","url":"https://www.spiegel.de/thema/baden_wuerttemberg/index.rss"},
+{"name":"DER SPIEGEL – Stuttgart","url":"https://www.spiegel.de/thema/stuttgart/index.rss"},
+{"name":"DIE ZEIT – Baden-Württemberg","url":"https://newsfeed.zeit.de/thema/baden-wuerttemberg"},
+{"name":"Landeshauptstadt Stuttgart – Aktuelle…","url":"https://www.stuttgart.de/service/aktuelle-meldungen/?sp%3Aout=rss&sp%3Acmp=search-1-0-searchResult&action=submit"},
+{"name":"Landeshauptstadt Stuttgart – EventSearch 1…","url":"https://www.stuttgart.de/service/veranstaltungen?sp%3Aout=rss&sp%3Acmp=eventSearch-1-0-searchResult&action=submit"},
+{"name":"Landeshauptstadt Stuttgart – Search 1 0…","url":"https://www.stuttgart.de/pressemitteilungen/?sp%3Aout=rss&sp%3Acmp=search-1-0-searchResult&action=submit"},
+{"name":"Mannheim.de","url":"https://www.mannheim.de/rss/nachrichten"},
+{"name":"Oberlandesgericht Stuttgart","url":"https://oberlandesgericht-stuttgart.justiz-bw.de/pb/site/pbs-bw-rebrush-jum/rss/8975136/Lde/index.html?id=8975147"},
+{"name":"Pressemitteilungen","url":"https://www.landtag-bw.de/blueprint/servlet/service/rss/de/509988/feed.rss"},
+{"name":"RNZ – Politik Hintergrund","url":"https://www.rnz.de/feed/154-RL_Politik_Hintergrund_free.xml"},
+{"name":"RNZ – Regionalticker","url":"https://www.rnz.de/feed/133-RL_Regioticker_Free.xml"},
+{"name":"RNZ – Südwest","url":"https://www.rnz.de/feed/157-RL_Suedwest_free.xml"},
+{"name":"RNZ – Topthemen","url":"https://www.rnz.de/feed/136-RL_Topthemen_free.xml"},
+{"name":"RZ","url":"https://feeds2.feedburner.com/Rems-Zeitung-Lokalnachrichten"},
+{"name":"SWR","url":"https://www.swr.de/~rss/swraktuell/index.xml"},
+{"name":"SWR3","url":"https://www.swr3.de/~rss/index.xml"},
+{"name":"t-online – Aktuelle News & Infos aus…","url":"https://www.t-online.de/region/baden-wuerttemberg/feed.rss"},
+{"name":"t-online – Stuttgart","url":"https://www.t-online.de/region/stuttgart/feed.rss"},
+{"name":"Tagesschau – Regionalnachrichten aus…","url":"https://www.tagesschau.de/inland/regional/badenwuerttemberg/index~rss2.xml"}
+]}

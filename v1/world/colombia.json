@@ -1,0 +1,11 @@
+{"version":1,"feeds":[
+{"name":"amerika21 – Kolumbien","url":"https://amerika21.de/geo/kolumbien/feed"},
+{"name":"AP News – Colombia","url":"https://news.google.com/rss/search?q=Colombia+site:apnews.com&hl=es&gl=CO&ceid=CO:es"},
+{"name":"Caracol Radio – Colombia","url":"https://caracol.com.co/arc/outboundfeeds/rss/category/tendencias/?outputType=xml"},
+{"name":"Colombia News","url":"https://colombiareports.com/feed/"},
+{"name":"Finance Colombia","url":"https://www.financecolombia.com/feed/"},
+{"name":"Google News – Noticias destacadas","url":"https://news.google.com/rss?hl=es-CO&gl=CO&ceid=CO:es"},
+{"name":"La República","url":"https://www.larepublica.co/rss"},
+{"name":"La Silla Vacía","url":"https://www.lasillavacia.com/rss"},
+{"name":"Reuters – Colombia","url":"https://news.google.com/rss/search?q=Colombia+site:reuters.com&hl=es&gl=CO&ceid=CO:es"}
+]}

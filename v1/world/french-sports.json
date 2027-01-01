@@ -1,0 +1,18 @@
+{"version":1,"feeds":[
+{"name":"20 Minutes – Sports","url":"https://partner-feeds.20min.ch/rss/20minutes/sports/"},
+{"name":"actualités et infos décalées… – Sport","url":"https://www.huffingtonpost.fr/sport/rss_headline.xml"},
+{"name":"franceinfo – Sports","url":"https://www.franceinfo.fr/sports.rss"},
+{"name":"Google News – sport","url":"https://news.google.com/rss/search?tbm=nws&q=sport&oq=sport&scoring=n&hl=fr&gl=FR&ceid=FR:fr"},
+{"name":"ICI – Sports","url":"https://www.francebleu.fr/rss/sports.xml"},
+{"name":"L'actualité","url":"https://lactualite.com/sports/feed/"},
+{"name":"L'Express.fr","url":"https://www.lexpress.fr/arc/outboundfeeds/rss/sport.xml"},
+{"name":"L'Humanité – Sports","url":"https://www.humanite.fr/sections/sports/feed"},
+{"name":"L'Équipe","url":"https://dwh.lequipe.fr/api/edito/rss?path=/"},
+{"name":"Le 10 Sport","url":"https://le10sport.com/fr/rss/omnisport/"},
+{"name":"Le Monde Sport","url":"https://www.lemonde.fr/sport/rss_full.xml"},
+{"name":"Le Nouvel Obs – Sport","url":"https://www.nouvelobs.com/sport/rss.xml"},
+{"name":"Le Parisien – Sports","url":"https://feeds.leparisien.fr/leparisien/rss/sports"},
+{"name":"Libération","url":"https://www.liberation.fr/arc/outboundfeeds/rss/category/sports/?outputType=xml"},
+{"name":"RMC Sport – Home Sport et société","url":"https://rmcsport.bfmtv.com/rss/societe/"},
+{"name":"Sport","url":"https://feeds.feedburner.com/euronews/PoHFlo8GFL0"}
+]}

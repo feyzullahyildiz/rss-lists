@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"Bitbo News","url":"https://bitbo.io/news/feed.xml"},
+{"name":"Bitcoin","url":"https://bitcoinist.com/category/bitcoin/feed/"},
+{"name":"Bitcoin & Markets","url":"https://bitcoinandmarkets.com/feed"},
+{"name":"Bitcoin Audible","url":"https://bitcoinaudible.com/feed"},
+{"name":"Bitcoin Core – Announcements","url":"https://bitcoincore.org/en/announcements.xml"},
+{"name":"Bitcoin Core – En","url":"https://bitcoincore.org/en/rss.xml"},
+{"name":"Bitcoin Core – Releasesrss","url":"https://bitcoincore.org/en/releasesrss.xml"},
+{"name":"Bitcoin Magazine","url":"https://bitcoinmagazine.com/news/feed"},
+{"name":"Bitcoin News","url":"https://bitcoinnews.com/feed/"},
+{"name":"Bitcoin Optech","url":"https://bitcoinops.org/feed.xml"},
+{"name":"Bitcoin Stack Exchange","url":"https://bitcoin.stackexchange.com/feeds"},
+{"name":"CoinJournal","url":"https://coinjournal.net/news/tag/bitcoin/feed/"},
+{"name":"crypto.news – Bitcoin","url":"https://crypto.news/tag/bitcoin/feed/"},
+{"name":"Cypherpunk Cogitations","url":"https://blog.lopp.net/rss/"},
+{"name":"dergigi.com","url":"https://dergigi.com/feed.xml"},
+{"name":"Google News – bitcoin privacy","url":"https://news.google.com/rss/search?q=bitcoin+privacy&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – silent payments bitcoin","url":"https://news.google.com/rss/search?q=%22silent+payments%22+bitcoin&hl=en-US&gl=US&ceid=US:en"},
+{"name":"No Bullshit Bitcoin","url":"https://www.nobsbitcoin.com/rss/"},
+{"name":"stacker news ~bitcoin","url":"https://stacker.news/~bitcoin/rss"},
+{"name":"The Bitcoin Manual","url":"https://thebitcoinmanual.com/feed/"},
+{"name":"The Liquid Blog","url":"https://blog.liquid.net/rss/"}
+]}

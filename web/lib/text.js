@@ -1,0 +1,17 @@
+/* Arayüz yazıları; # yerine sayı gelir. Sayfaya dokuz dilde gömülür, web/client.js seçileni yazar. */
+const TEXT = {
+  tr: { lang: "Türkçe", title: "Hazır RSS listeleri", intro: "Bir liste aç, okumak istediğin kaynakları işaretle", sources: "# kaynak", on: "# açık", back: "Geri", keys: "▲ ▼ gez, Enter seç, Esc geri", lists: "Listeler", json: "JSON adresleri", note: "Burada ne seçtiğin yalnızca bu tarayıcıda kalır. Listeleri kendi uygulamanda kullanmak için:" },
+  en: { lang: "English", title: "Ready-made RSS lists", intro: "Open a list and tick the sources you want to read", sources: "# sources", on: "# on", back: "Back", keys: "▲ ▼ move, Enter select, Esc back", lists: "Lists", json: "JSON endpoints", note: "What you pick here stays in this browser. To use the lists in your own app:" },
+  es: { lang: "Español", title: "Listas RSS preparadas", intro: "Abre una lista y marca las fuentes que quieras leer", sources: "# fuentes", on: "# activas", back: "Atrás", keys: "▲ ▼ mover, Enter elegir, Esc atrás", lists: "Listas", json: "Direcciones JSON", note: "Lo que elijas aquí se queda en este navegador. Para usar las listas en tu propia aplicación:" },
+  ar: { lang: "العربية", title: "قوائم RSS جاهزة", intro: "افتح قائمة وحدّد المصادر التي تريد قراءتها", sources: "المصادر: #", on: "المفعّلة: #", back: "رجوع", keys: "▲ ▼ تنقّل، Enter اختيار، Esc رجوع", lists: "القوائم", json: "عناوين JSON", note: "ما تختاره هنا يبقى في هذا المتصفح فقط. لاستخدام القوائم في تطبيقك:" },
+  de: { lang: "Deutsch", title: "Fertige RSS-Listen", intro: "Liste öffnen und gewünschte Quellen ankreuzen", sources: "# Quellen", on: "# an", back: "Zurück", keys: "▲ ▼ bewegen, Enter wählen, Esc zurück", lists: "Listen", json: "JSON-Adressen", note: "Deine Auswahl bleibt nur in diesem Browser. So nutzt du die Listen in deiner eigenen App:" },
+  fr: { lang: "Français", title: "Listes RSS prêtes à l’emploi", intro: "Ouvrez une liste et cochez les sources à lire", sources: "# sources", on: "# activées", back: "Retour", keys: "▲ ▼ naviguer, Entrée choisir, Échap retour", lists: "Listes", json: "Adresses JSON", note: "Vos choix restent dans ce navigateur. Pour utiliser les listes dans votre application :" },
+  it: { lang: "Italiano", title: "Liste RSS pronte", intro: "Apri una lista e spunta le fonti che vuoi leggere", sources: "# fonti", on: "# attive", back: "Indietro", keys: "▲ ▼ scorri, Invio scegli, Esc indietro", lists: "Liste", json: "Indirizzi JSON", note: "Ciò che scegli resta solo in questo browser. Per usare le liste nella tua app:" },
+  pt: { lang: "Português", title: "Listas RSS prontas", intro: "Abra uma lista e marque as fontes que quer ler", sources: "# fontes", on: "# ativas", back: "Voltar", keys: "▲ ▼ navegar, Enter escolher, Esc voltar", lists: "Listas", json: "Endereços JSON", note: "O que você escolher fica só neste navegador. Para usar as listas no seu aplicativo:" },
+  ru: { lang: "Русский", title: "Готовые списки RSS", intro: "Откройте список и отметьте нужные источники", sources: "Источников: #", on: "Включено: #", back: "Назад", keys: "▲ ▼ выбор, Enter открыть, Esc назад", lists: "Списки", json: "Адреса JSON", note: "Ваш выбор хранится только в этом браузере. Чтобы использовать списки в своём приложении:" },
+};
+
+export const LANGS = Object.entries(TEXT).map(([code, t]) => [code, t.lang]);
+
+/** Bir yazının bütün dilleri: { tr, en, … } */
+export const text = (key) => Object.fromEntries(Object.entries(TEXT).map(([code, t]) => [code, t[key]]));

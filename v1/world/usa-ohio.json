@@ -1,0 +1,18 @@
+{"version":1,"feeds":[
+{"name":"10TV","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Awww.10tv.com/"},
+{"name":"Akron Beacon Journal","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Abeaconjournal.com"},
+{"name":"Cincinnati CityBeat","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Awww.citybeat.com"},
+{"name":"Cincinnati Enquirer","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Acincinnati.com"},
+{"name":"cleveland.com – Outboundfeeds","url":"https://cleveland.com/arc/outboundfeeds/rss/category/news/?outputType=xml"},
+{"name":"Cleveland.com – Site:cleveland.com","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Acleveland.com"},
+{"name":"Dayton Daily News","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Adaytondailynews.com"},
+{"name":"LimaOhio.com","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Alimaohio.com"},
+{"name":"NBC4 WCMH-TV","url":"https://nbc4i.com/feed/"},
+{"name":"Ohio Capital Journal","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Aohiocapitaljournal.com"},
+{"name":"State-Ohio","url":"http://www.wcpo.com/news/state/state-ohio.rss"},
+{"name":"The Columbus Dispatch","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Adispatch.com"},
+{"name":"Toledo Blade","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Atoledoblade.com"},
+{"name":"WCPO 9 Cincinnati","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Ahttps://www.wcpo.com/"},
+{"name":"WKYC","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Awww.wkyc.com/"},
+{"name":"WOSU Public Media","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=site%3Awww.wosu.org/"}
+]}

@@ -1,0 +1,21 @@
+{"version":1,"feeds":[
+{"name":"Boyle Today","url":"https://www.boyletoday.com/feed/"},
+{"name":"Crime World","url":"https://www.sundayworld.com/rss/section/AB8414F1-6128-4ECA-9ACE-6B85AE1288A8"},
+{"name":"Financial Times – Ireland","url":"https://www.ft.com/ireland?format=rss"},
+{"name":"Google News – Ireland","url":"https://news.google.com/atom/topics/CAAqIQgKIhtDQkFTRGdvSUwyMHZNRE55ZERrU0FtVnVLQUFQAQ?hl=en-IE&gl=IE&ceid=IE%3Aen&oc=11"},
+{"name":"Gript","url":"https://gript.ie/feed/"},
+{"name":"Highland Radio","url":"https://highlandradio.com/feed/"},
+{"name":"Irish Independent","url":"https://www.independent.ie/rss"},
+{"name":"Irish Mirror","url":"https://www.irishmirror.ie/?service=rss"},
+{"name":"Irish News","url":"https://www.irishnews.com/arc/outboundfeeds/rss/"},
+{"name":"Irish Star","url":"https://www.irishstar.com/?service=rss"},
+{"name":"IrishCentral","url":"https://www.irishcentral.com/feeds/section-articles.atom"},
+{"name":"IrishExaminer.com","url":"https://www.irishexaminer.com/feed/35-top_news.xml"},
+{"name":"RTÉ – Ireland","url":"https://www.rte.ie/feeds/rss/?index=/news/ireland/"},
+{"name":"RTÉ – News Headlines","url":"https://www.rte.ie/feeds/rss/?index=%2Fnews%2F"},
+{"name":"techbuzzireland.com","url":"https://techbuzzireland.com/feed/"},
+{"name":"TechCentral.ie","url":"https://www.techcentral.ie/feed/"},
+{"name":"The Irish Economy","url":"http://www.irisheconomy.ie/index.php/feed/"},
+{"name":"The Irish Sun","url":"https://www.thesun.ie/feed/"},
+{"name":"TheJournal.ie","url":"https://www.thejournal.ie/feed/"}
+]}

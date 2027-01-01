@@ -1,0 +1,21 @@
+{"version":1,"feeds":[
+{"name":"Barnet Post","url":"https://barnetpost.co.uk/feed/"},
+{"name":"BBC","url":"https://feeds.bbci.co.uk/news/england/london/rss.xml?edition=uk"},
+{"name":"EALING.NEWS","url":"https://www.ealing.news/feed/"},
+{"name":"Hot Dinners","url":"https://www.hot-dinners.com/gastro-blog/latest-restaurant-food-news?format=feed&type=rss"},
+{"name":"ianVisits","url":"https://www.ianvisits.co.uk/articles/feed/"},
+{"name":"Inside Croydon","url":"https://insidecroydon.com/feed/"},
+{"name":"London On The Inside","url":"https://londontheinside.com/feed/"},
+{"name":"London SE1","url":"https://www.se1.news/rss/"},
+{"name":"Londonist","url":"https://londonist.com/category/news/feed"},
+{"name":"LondonWorld","url":"https://www.londonworld.com/rss"},
+{"name":"Love London Love Culture","url":"https://lovelondonloveculture.com/feed/"},
+{"name":"Metro – London","url":"https://metro.co.uk/tag/london/feed/"},
+{"name":"Metropolitan Police","url":"https://news.met.police.uk/rss/current_news/66871"},
+{"name":"My London","url":"https://www.mylondon.news/rss.xml"},
+{"name":"OnLondon","url":"https://www.onlondon.co.uk/feed/"},
+{"name":"South London News (SLN)","url":"https://southlondonnews.co.uk/feed/"},
+{"name":"southlondon.co.uk","url":"https://southlondon.co.uk/feed/"},
+{"name":"The Guardian – London","url":"https://www.theguardian.com/uk/london/rss"},
+{"name":"The Standard – London","url":"https://www.standard.co.uk/news/london/rss"}
+]}

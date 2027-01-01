@@ -1,0 +1,22 @@
+{"version":1,"feeds":[
+{"name":"3rd Degree","url":"https://3rddegree.net/feed"},
+{"name":"All For XI","url":"https://www.allforxi.com/rss/index.xml"},
+{"name":"AS – Feed MRSS-S mls_major_league_soccer_a","url":"https://feeds.as.com/mrss-s/list/as/site/en.as.com/tag/mls_major_league_soccer_a"},
+{"name":"BBC – Sport","url":"https://feeds.bbci.co.uk/sport/football/us-major-league/rss.xml"},
+{"name":"Equalizer Soccer – NWSL","url":"https://equalizersoccer.com/category/nwsl-national-womens-soccer-league/feed/"},
+{"name":"Front Row Soccer","url":"https://www.frontrowsoccer.com/feed/"},
+{"name":"Google News – Major League Soccer","url":"https://news.google.com/rss/search?q=Major+League+Soccer&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – MLS","url":"https://news.google.com/rss/search?q=MLS&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – NWSL","url":"https://news.google.com/rss/search?q=NWSL&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – USL","url":"https://news.google.com/rss/search?q=USL&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Hudson River Blue","url":"https://www.hudsonriverblue.com/latest/rss/"},
+{"name":"OurSports Central – Major League Soccer…","url":"https://www.oursportscentral.com/feeds/l9.xml"},
+{"name":"OurSports Central – National Women's…","url":"https://www.oursportscentral.com/feeds/l222.xml"},
+{"name":"talkSPORT – Major League Soccer","url":"https://talksport.com/topic/major-league-soccer/feed/"},
+{"name":"The Guardian – MLS","url":"https://www.theguardian.com/football/mls/rss"},
+{"name":"The Guardian – NWSL","url":"https://www.theguardian.com/football/nwsl-national-womens-soccer-league/rss"},
+{"name":"The New York Times – MLS","url":"https://www.nytimes.com/athletic/rss/mls/"},
+{"name":"The New York Times – NWSL","url":"https://www.nytimes.com/athletic/rss/nwsl/"},
+{"name":"The New York Times – USL","url":"https://www.nytimes.com/athletic/rss/usl/"},
+{"name":"Yahoo Sports – Mls","url":"https://sports.yahoo.com/soccer/mls/rss/"}
+]}

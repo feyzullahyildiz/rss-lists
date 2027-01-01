@@ -1,0 +1,50 @@
+{"version":1,"categories":[
+{"id":"tr-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":16,"feeds":[
+{"name":"TRT Haber","url":"https://www.trthaber.com/manset_articles.rss"},
+{"name":"BBC Türkçe","url":"https://feeds.bbci.co.uk/turkce/rss.xml"},
+{"name":"NTV","url":"https://www.ntv.com.tr/gundem.rss"},
+{"name":"Habertürk","url":"https://www.haberturk.com/rss"},
+{"name":"Anadolu Ajansı","url":"https://www.aa.com.tr/tr/rss/default?cat=guncel"},
+{"name":"DW Türkçe","url":"https://rss.dw.com/rdf/rss-tur-all"},
+{"name":"Euronews Türkçe","url":"https://tr.euronews.com/rss"},
+{"name":"Independent Türkçe","url":"https://www.indyturk.com/rss.xml"},
+{"name":"Hürriyet","url":"https://www.hurriyet.com.tr/rss/anasayfa"},
+{"name":"Sözcü","url":"https://www.sozcu.com.tr/feeds-son-dakika"},
+{"name":"Cumhuriyet","url":"https://www.cumhuriyet.com.tr/rss"},
+{"name":"Sabah","url":"https://www.sabah.com.tr/rss/anasayfa.xml"},
+{"name":"Yeni Şafak","url":"https://www.yenisafak.com/rss"},
+{"name":"CNN Türk","url":"https://www.cnnturk.com/feed/rss/all/news"},
+{"name":"GZT","url":"https://www.gzt.com/rss"},
+{"name":"TGRT Haber","url":"https://www.tgrthaber.com/rss/gundem"}
+]},
+{"id":"tr-world","name":{"tr":"Dünya","en":"World","es":"Mundo","ar":"العالم","de":"Welt","fr":"Monde","it":"Mondo","pt":"Mundo","ru":"Мир"},"count":2,"feeds":[
+{"name":"NTV Dünya","url":"https://www.ntv.com.tr/dunya.rss"},
+{"name":"AA Dünya","url":"https://www.aa.com.tr/tr/rss/default?cat=dunya"}
+]},
+{"id":"tr-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":5,"feeds":[
+{"name":"Bloomberg HT","url":"https://www.bloomberght.com/rss"},
+{"name":"Dünya Gazetesi","url":"https://www.dunya.com/rss"},
+{"name":"Ekonomim","url":"https://www.ekonomim.com/rss"},
+{"name":"TRT Haber Ekonomi","url":"https://www.trthaber.com/ekonomi_articles.rss"},
+{"name":"AA Ekonomi","url":"https://www.aa.com.tr/tr/rss/default?cat=ekonomi"}
+]},
+{"id":"tr-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":5,"feeds":[
+{"name":"AA Spor","url":"https://www.aa.com.tr/tr/rss/default?cat=spor"},
+{"name":"Habertürk Spor","url":"https://www.haberturk.com/rss/spor.xml"},
+{"name":"Hürriyet Spor","url":"https://www.hurriyet.com.tr/rss/spor"},
+{"name":"A Spor","url":"https://www.aspor.com.tr/rss/anasayfa.xml"},
+{"name":"Motorsport Türkiye","url":"https://tr.motorsport.com/rss/all/news/"}
+]},
+{"id":"tr-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":3,"feeds":[
+{"name":"Webtekno","url":"https://www.webtekno.com/rss.xml"},
+{"name":"ShiftDelete.Net","url":"https://shiftdelete.net/feed"},
+{"name":"DonanımHaber","url":"https://www.donanimhaber.com/rss/tum/"}
+]},
+{"id":"tr-science-culture","name":{"tr":"Bilim ve kültür","en":"Science and culture","es":"Ciencia y cultura","ar":"علوم وثقافة","de":"Wissen und Kultur","fr":"Sciences et culture","it":"Scienza e cultura","pt":"Ciência e cultura","ru":"Наука и культура"},"count":5,"feeds":[
+{"name":"Arkeofili","url":"https://arkeofili.com/feed/"},
+{"name":"AA Bilim Teknoloji","url":"https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji"},
+{"name":"TRT Haber Kültür Sanat","url":"https://www.trthaber.com/kultur_sanat_articles.rss"},
+{"name":"Beyazperde","url":"https://www.beyazperde.com/rss/haberler.xml"},
+{"name":"Listelist","url":"https://listelist.com/feed/"}
+]}
+]}

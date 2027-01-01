@@ -1,0 +1,15 @@
+{"version":1,"feeds":[
+{"name":"Aktuelles von DESY (RSS)","url":"http://www.desy.de/aktuelles/news_suche/rssfeed.xml"},
+{"name":"Allgemeiner Deutscher Fahrrad-Club…","url":"https://hamburg.adfc.de/aktuelles/rss"},
+{"name":"Die Zeit","url":"https://newsfeed.zeit.de/index"},
+{"name":"FC St. Pauli","url":"https://www.fcstpauli.com/rss.xml"},
+{"name":"Hamburg kocht!","url":"https://hamburgkocht.blogspot.com/feeds/posts/default"},
+{"name":"Hamburger Abendblatt","url":"https://www.abendblatt.de/hamburg/rss"},
+{"name":"Hamburgportal","url":"https://www.hamburgportal.de/feed/"},
+{"name":"Kultur Hamburg – Kurse","url":"https://www.kultur-hamburg.de/rss/kurs/"},
+{"name":"Kultur Hamburg – Veranstaltungen","url":"https://www.kultur-hamburg.de/rss/veranstaltung/"},
+{"name":"NDR – Nachrichten aus Hamburg","url":"https://www.ndr.de/nachrichten/hamburg/index~rss2.xml"},
+{"name":"Newsroom","url":"https://www.uni-hamburg.de/newsroom.atom"},
+{"name":"Nextfeed","url":"https://nextfeed.net/board/Hamburg/3gB5FScl/feed"},
+{"name":"vzhh.de","url":"https://www.vzhh.de/rss/artikel"}
+]}

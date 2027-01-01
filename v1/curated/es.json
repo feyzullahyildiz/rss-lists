@@ -1,0 +1,33 @@
+{"version":1,"categories":[
+{"id":"es-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":9,"feeds":[
+{"name":"El País","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"},
+{"name":"BBC Mundo","url":"https://feeds.bbci.co.uk/mundo/rss.xml"},
+{"name":"El Mundo","url":"https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"},
+{"name":"20minutos","url":"https://www.20minutos.es/rss/"},
+{"name":"ABC","url":"https://www.abc.es/rss/2.0/portada/"},
+{"name":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"},
+{"name":"Euronews","url":"https://es.euronews.com/rss"},
+{"name":"France 24","url":"https://www.france24.com/es/rss"},
+{"name":"DW Español","url":"https://rss.dw.com/rdf/rss-sp-all"}
+]},
+{"id":"es-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":1,"feeds":[
+{"name":"Cinco Días","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada"}
+]},
+{"id":"es-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":4,"feeds":[
+{"name":"AS","url":"https://feeds.as.com/mrss-s/pages/as/site/as.com/portada"},
+{"name":"Marca","url":"https://e00-marca.uecdn.es/rss/portada.xml"},
+{"name":"Mundo Deportivo","url":"https://www.mundodeportivo.com/rss/home.xml"},
+{"name":"Motorsport.com","url":"https://es.motorsport.com/rss/all/news/"}
+]},
+{"id":"es-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":3,"feeds":[
+{"name":"Xataka","url":"https://www.xataka.com/feedburner.xml"},
+{"name":"Hipertextual","url":"https://hipertextual.com/feed"},
+{"name":"Genbeta","url":"https://www.genbeta.com/feedburner.xml"}
+]},
+{"id":"es-science-culture","name":{"tr":"Bilim ve kültür","en":"Science and culture","es":"Ciencia y cultura","ar":"علوم وثقافة","de":"Wissen und Kultur","fr":"Sciences et culture","it":"Scienza e cultura","pt":"Ciência e cultura","ru":"Наука и культура"},"count":4,"feeds":[
+{"name":"Muy Interesante","url":"https://www.muyinteresante.com/feed/"},
+{"name":"El País Ciencia","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"},
+{"name":"El País Cultura","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"},
+{"name":"Espinof","url":"https://www.espinof.com/feedburner.xml"}
+]}
+]}

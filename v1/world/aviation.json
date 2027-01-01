@@ -1,0 +1,13 @@
+{"version":1,"feeds":[
+{"name":"Aero-News Network","url":"https://www.aero-news.net/news/rssfeed.xml"},
+{"name":"AGN","url":"https://aerospaceglobalnews.com/feed/"},
+{"name":"AirlineGeeks.com","url":"https://airlinegeeks.com/feed/"},
+{"name":"Aviation24.be","url":"https://www.aviation24.be/feed"},
+{"name":"Aviationkart","url":"https://www.aviationkart.com/blogs/news.atom"},
+{"name":"AVweb","url":"https://www.avweb.com/feed"},
+{"name":"FlightGlobal","url":"https://www.flightglobal.com/rss"},
+{"name":"Flightradar24 Blog","url":"https://www.flightradar24.com/blog/feed"},
+{"name":"Simple Flying","url":"https://simpleflying.com/feed"},
+{"name":"The Air Current","url":"https://theaircurrent.com/feed/"},
+{"name":"UK Aviation News","url":"https://ukaviation.news/feed"}
+]}

@@ -1,0 +1,20 @@
+{"version":1,"feeds":[
+{"name":"Al Jazeera","url":"https://www.aljazeera.com/xml/rss/all.xml"},
+{"name":"Drop Site News","url":"https://www.dropsitenews.com/feed"},
+{"name":"France 24 – War in Gaza","url":"https://www.france24.com/en/tag/israel-hamas-war/rss"},
+{"name":"Israel Palestine News","url":"https://israelpalestinenews.org/feed/"},
+{"name":"Middle East Eye","url":"https://www.middleeasteye.net/rss"},
+{"name":"Mondoweiss","url":"https://mondoweiss.net/feed/"},
+{"name":"PNN","url":"https://english.pnn.ps/feed"},
+{"name":"The Guardian – Gaza","url":"https://www.theguardian.com/world/gaza/rss"},
+{"name":"The Intercept","url":"https://theintercept.com/feed/"},
+{"name":"The New York Times – Palestinian Authority","url":"https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/topic/organization/the-palestinian-authority/rss.xml"},
+{"name":"The New York Times – World","url":"https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/news-event/israel-hamas-gaza/rss.xml"},
+{"name":"The Palestinian Information Center","url":"https://english.palinfo.com/feed/"},
+{"name":"Ultra Palestine","url":"https://ultrapal.ultrasawt.com/rss.xml"},
+{"name":"UNRWA","url":"https://www.unrwa.org/rss.xml"},
+{"name":"Vox – Palestine","url":"https://www.vox.com/rss/palestine/index.xml"},
+{"name":"We Are Not Numbers","url":"https://wearenotnumbers.org/feed/"},
+{"name":"جريدة القدس","url":"https://www.alquds.com/en/rss"},
+{"name":"وكالة شهاب للأنباء","url":"https://shehabnews.com/rss/category/all"}
+]}

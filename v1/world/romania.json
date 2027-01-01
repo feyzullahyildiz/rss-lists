@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"adevarul.ro","url":"https://adevarul.ro/rss/"},
+{"name":"Biziday","url":"https://www.biziday.ro/feed/"},
+{"name":"Bursa.ro","url":"https://www.bursa.ro/_rss/?t=tzs"},
+{"name":"Digi24","url":"https://www.digi24.ro/rss"},
+{"name":"DigiSport","url":"https://www.digisport.ro/rss"},
+{"name":"Economedia.ro","url":"https://economedia.ro/feed"},
+{"name":"Edupedu.ro","url":"https://www.edupedu.ro/feed/"},
+{"name":"Financial Times – Romania","url":"https://www.ft.com/romania?format=rss"},
+{"name":"G4Media.ro","url":"https://www.g4media.ro/feed"},
+{"name":"Google News – România","url":"https://news.google.com/rss/topics/CAAqIQgKIhtDQkFTRGdvSUwyMHZNRFpqTVhrU0FuSnZLQUFQAQ?hl=ro&gl=RO&ceid=RO%3Aro&oc=11"},
+{"name":"GSP.ro","url":"https://www.gsp.ro/rss.xml"},
+{"name":"Gândul","url":"https://www.gandul.ro/feed"},
+{"name":"HotNews.ro","url":"https://www.hotnews.ro/rss"},
+{"name":"Libertatea","url":"https://www.libertatea.ro/feed"},
+{"name":"Mediafax","url":"https://www.mediafax.ro/rss"},
+{"name":"Playtech.ro","url":"https://playtech.ro/feed"},
+{"name":"Recorder","url":"https://recorder.ro/feed/"},
+{"name":"Republica","url":"https://republica.ro/rss"},
+{"name":"Snoop","url":"https://snoop.ro/feed/"},
+{"name":"ZF","url":"https://www.zf.ro/rss"},
+{"name":"Știrile ProTV","url":"https://rss.stirileprotv.ro/"}
+]}

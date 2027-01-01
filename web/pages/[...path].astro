@@ -1,0 +1,64 @@
+---
+/* Ana sayfa ve her klasör için bir sayfa; uygulamadaki kaynak seçme penceresinin benzeri. */
+import { found, inside, isSection, lists, nameOf, pages } from "../lib/data.js";
+import Layout from "../lib/Layout.astro";
+import T from "../lib/T.astro";
+import { text } from "../lib/text.js";
+
+export const getStaticPaths = () => pages.map(({ route, trail }) => ({ params: { path: route || undefined }, props: { route, trail } }));
+
+const { route, trail } = Astro.props;
+const depth = trail.length;
+const up = (n) => "../".repeat(n) || "./";
+const { categories, feeds } = depth ? inside(trail.at(-1)) : { categories: lists, feeds: [] };
+// Dünya'da sıra, gösterilen dildeki ada göre; Ülkeler ve Konular ile öteki listeler verildiği gibi
+const sorted = trail[0]?.id === "world" && depth > 1;
+if (sorted) categories.sort((a, b) => a.name.tr.localeCompare(b.name.tr, "tr"));
+const title = depth ? nameOf(trail) : text("title");
+const groups = [...categories.map((c) => (isSection(c) ? { section: c, feeds: c.feeds } : { folder: c })), { feeds }];
+---
+<Layout title={title} root={up(depth)} page="lists">
+  <main id="picker">
+    <header>
+      {depth > 0 && (
+        <a id="back" href="../" data-i18n-label={JSON.stringify(text("back"))} aria-label={text("back").tr}>
+          <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        </a>
+      )}
+      <div id="title">
+        {depth ? (
+          <p id="crumb">
+            <T as="a" text={text("title")} href={up(depth)} />{trail.slice(0, -1).map((_, i) => <> / <T as="a" text={nameOf(trail.slice(0, i + 1))} href={up(depth - i - 1)} /></>)}
+          </p>
+        ) : <T as="p" text={text("intro")} />}
+        <T as="h1" text={title} />
+      </div>
+      <T id="total" text={text("on")} data-on="" hidden />
+    </header>
+    <div id="rows" data-sorted={sorted || undefined} data-rtl={(trail[0]?.id === "curated" && trail[1]?.lang === "ar") || undefined}>
+      {groups.map(({ folder, section, feeds }) => folder ? (
+        <a class:list={["row", { list: !depth }]} href={`${folder.id}/`} data-file={folder.file}>
+          <span class="name"><T text={nameOf([...trail, folder])} />{folder.about && <T as="small" text={folder.about} />}</span>
+          <T class="value on" text={text("on")} data-on={[route, folder.id].filter(Boolean).join("/")} hidden />
+          <T class="value" text={depth ? { en: "#" } : text("sources")} n={folder.count} />
+          <svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+        </a>
+      ) : (
+        <>
+          {section && <T as="h2" text={section.name} />}
+          {feeds.map((f) => (
+            <button class="row" role="checkbox" aria-checked="false" data-url={f.url} data-in={found.get(f.url).join(" ")}>
+              <span class="name">{f.name}</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1.5" /><path d="M7.5 12.2l3 3 6-6.2" /></svg>
+            </button>
+          ))}
+        </>
+      ))}
+      {!depth && <p class="note"><T text={text("note")} />{" "}<T as="a" text={text("json")} href="json/" /></p>}
+    </div>
+    <footer>
+      <T id="help" text={text("keys")} />
+      <a id="url" target="_blank" rel="noreferrer" dir="ltr"></a>
+    </footer>
+  </main>
+</Layout>

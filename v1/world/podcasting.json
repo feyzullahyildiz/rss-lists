@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"Ad Results Media","url":"https://www.adresultsmedia.com/feed/"},
+{"name":"AdsWizz","url":"https://www.adswizz.com/feed/"},
+{"name":"Articles & Info from The End","url":"https://www.theend.fyi/article/rss.xml"},
+{"name":"auphonic.com","url":"https://feeds.feedburner.com/auphonic-latest"},
+{"name":"Eurowaves","url":"https://eurowaves.substack.com/feed"},
+{"name":"Good Tape","url":"https://goodtape.com/feed/"},
+{"name":"Google News – podcasting","url":"https://news.google.com/rss/search?hl=en-US&gl=US&q=podcasting&ceid=US:en"},
+{"name":"Hacker News – Newest","url":"https://hnrss.org/newest?q=podcast"},
+{"name":"Medium – PRX Official","url":"https://medium.com/feed/prxofficial"},
+{"name":"Pod the North","url":"https://podthenorth.substack.com/feed"},
+{"name":"Podcast Marketing Magic","url":"https://podcastmarketingmagic.substack.com/feed"},
+{"name":"PodcastingToday","url":"https://podcastingtoday.co.uk/feed/"},
+{"name":"Podnews","url":"https://podnews.net/rss/articles"},
+{"name":"Podnews – Full","url":"https://podnews.net/rss/single/full"},
+{"name":"Podnews – New Podcasts","url":"https://podnews.net/sitemap/trailers.xml"},
+{"name":"Podnews – podcasting events","url":"https://podnews.net/prebuilt/rss-events.xml"},
+{"name":"Podnews – press releases","url":"https://podnews.net/prebuilt/rss-press-releases.xml"},
+{"name":"Podtrac","url":"http://analytics.podtrac.com/blog?format=RSS"},
+{"name":"Spotify","url":"https://newsroom.spotify.com/feed/"},
+{"name":"Westwood One","url":"https://www.westwoodone.com/feed/"},
+{"name":"YouTube Insider","url":"https://blog.youtube/rss/"}
+]}

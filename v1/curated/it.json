@@ -1,0 +1,24 @@
+{"version":1,"categories":[
+{"id":"it-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":4,"feeds":[
+{"name":"ANSA","url":"https://www.ansa.it/sito/ansait_rss.xml"},
+{"name":"la Repubblica","url":"https://www.repubblica.it/rss/homepage/rss2.0.xml"},
+{"name":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com/rss/italia.xml"},
+{"name":"Euronews","url":"https://it.euronews.com/rss"}
+]},
+{"id":"it-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":2,"feeds":[
+{"name":"Il Sole 24 Ore Economia","url":"https://www.ilsole24ore.com/rss/economia.xml"},
+{"name":"ANSA Economia","url":"https://www.ansa.it/sito/notizie/economia/economia_rss.xml"}
+]},
+{"id":"it-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":2,"feeds":[
+{"name":"ANSA Sport","url":"https://www.ansa.it/sito/notizie/sport/sport_rss.xml"},
+{"name":"Motorsport.com","url":"https://it.motorsport.com/rss/all/news/"}
+]},
+{"id":"it-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":2,"feeds":[
+{"name":"Punto Informatico","url":"https://www.punto-informatico.it/feed/"},
+{"name":"HDblog","url":"https://www.hdblog.it/feed/"}
+]},
+{"id":"it-science-culture","name":{"tr":"Bilim ve kültür","en":"Science and culture","es":"Ciencia y cultura","ar":"علوم وثقافة","de":"Wissen und Kultur","fr":"Sciences et culture","it":"Scienza e cultura","pt":"Ciência e cultura","ru":"Наука и культура"},"count":2,"feeds":[
+{"name":"Focus","url":"https://www.focus.it/rss"},
+{"name":"ANSA Cultura","url":"https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml"}
+]}
+]}

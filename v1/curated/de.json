@@ -1,0 +1,35 @@
+{"version":1,"categories":[
+{"id":"de-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":11,"feeds":[
+{"name":"Tagesschau","url":"https://www.tagesschau.de/index~rss2.xml"},
+{"name":"Der Spiegel","url":"https://www.spiegel.de/schlagzeilen/index.rss"},
+{"name":"Die Zeit","url":"https://newsfeed.zeit.de/index"},
+{"name":"FAZ","url":"https://www.faz.net/rss/aktuell/"},
+{"name":"Süddeutsche Zeitung","url":"https://rss.sueddeutsche.de/rss/Topthemen"},
+{"name":"ntv","url":"https://www.n-tv.de/rss"},
+{"name":"Welt","url":"https://www.welt.de/feeds/latest.rss"},
+{"name":"DW","url":"https://rss.dw.com/rdf/rss-de-all"},
+{"name":"Euronews","url":"https://de.euronews.com/rss"},
+{"name":"ORF","url":"https://rss.orf.at/news.xml"},
+{"name":"NZZ","url":"https://www.nzz.ch/recent.rss"}
+]},
+{"id":"de-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":3,"feeds":[
+{"name":"Handelsblatt","url":"https://www.handelsblatt.com/contentexport/feed/schlagzeilen"},
+{"name":"WirtschaftsWoche","url":"https://www.wiwo.de/contentexport/feed/rss/schlagzeilen"},
+{"name":"ntv Wirtschaft","url":"https://www.n-tv.de/wirtschaft/rss"}
+]},
+{"id":"de-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":3,"feeds":[
+{"name":"Sportschau","url":"https://www.sportschau.de/index~rss2.xml"},
+{"name":"ntv Sport","url":"https://www.n-tv.de/sport/rss"},
+{"name":"Motorsport.com","url":"https://de.motorsport.com/rss/all/news/"}
+]},
+{"id":"de-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":3,"feeds":[
+{"name":"heise online","url":"https://www.heise.de/rss/heise-atom.xml"},
+{"name":"Golem","url":"https://rss.golem.de/rss.php?feed=RSS2.0"},
+{"name":"t3n","url":"https://t3n.de/rss.xml"}
+]},
+{"id":"de-science-culture","name":{"tr":"Bilim ve kültür","en":"Science and culture","es":"Ciencia y cultura","ar":"علوم وثقافة","de":"Wissen und Kultur","fr":"Sciences et culture","it":"Scienza e cultura","pt":"Ciência e cultura","ru":"Наука и культура"},"count":3,"feeds":[
+{"name":"Spektrum","url":"https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406"},
+{"name":"ntv Wissen","url":"https://www.n-tv.de/wissen/rss"},
+{"name":"Spiegel Kultur","url":"https://www.spiegel.de/kultur/index.rss"}
+]}
+]}

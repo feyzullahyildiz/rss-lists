@@ -1,0 +1,20 @@
+{"version":1,"feeds":[
+{"name":"Euronews – Svizzera","url":"https://it.euronews.com/rss?format=mrss&level=tag&name=svizzera"},
+{"name":"laRegione – Culture","url":"https://media.laregione.ch/files/domains/laregione.ch/rss/rss_culture.xml"},
+{"name":"laRegione – Sport","url":"https://media.laregione.ch/files/domains/laregione.ch/rss/rss_sport.xml"},
+{"name":"laRegione – Svizzera","url":"https://media.laregione.ch/files/domains/laregione.ch/rss/rss_svizzera.xml"},
+{"name":"laRegione – Ticino","url":"https://media.laregione.ch/files/domains/laregione.ch/rss/rss_ticino.xml"},
+{"name":"RSI – Consumi","url":"https://www.rsi.ch/info/consumi/?f=rss"},
+{"name":"RSI – Cultura e spettacoli","url":"https://www.rsi.ch/info/cultura-e-spettacoli/?f=rss"},
+{"name":"RSI – Economia","url":"https://www.rsi.ch/info/economia/?f=rss"},
+{"name":"RSI – Salute","url":"https://www.rsi.ch/info/salute/?f=rss"},
+{"name":"RSI – Sport","url":"https://www.rsi.ch/sport/?f=rss"},
+{"name":"RSI – Svizzera","url":"https://www.rsi.ch/info/svizzera/?f=rss"},
+{"name":"Ticinolive – Economia","url":"https://www.ticinolive.ch/economia/feed/"},
+{"name":"Ticinolive – Svizzera","url":"https://www.ticinolive.ch/svizzera/feed/"},
+{"name":"Ticinolive – Ticino","url":"https://www.ticinolive.ch/ticino/feed/"},
+{"name":"tio.ch – Agenda","url":"https://media.tio.ch/files/domains/tio.ch/rss/rss_agenda.xml"},
+{"name":"tio.ch – Sport","url":"https://media.tio.ch/files/domains/tio.ch/rss/rss_sport.xml"},
+{"name":"tio.ch – Svizzera","url":"https://media.tio.ch/files/domains/tio.ch/rss/rss_svizzera.xml"},
+{"name":"tio.ch – Ticino","url":"https://media.tio.ch/files/domains/tio.ch/rss/rss_ticino.xml"}
+]}

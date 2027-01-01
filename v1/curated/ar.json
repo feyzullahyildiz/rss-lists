@@ -1,0 +1,30 @@
+{"version":1,"categories":[
+{"id":"ar-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":11,"feeds":[
+{"name":"الجزيرة","url":"https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"},
+{"name":"BBC عربي","url":"https://feeds.bbci.co.uk/arabic/rss.xml"},
+{"name":"سكاي نيوز عربية","url":"https://www.skynewsarabia.com/rss"},
+{"name":"CNN بالعربية","url":"https://arabic.cnn.com/api/v1/rss/rss.xml"},
+{"name":"الشرق الأوسط","url":"https://aawsat.com/feed"},
+{"name":"فرانس 24","url":"https://www.france24.com/ar/rss"},
+{"name":"DW عربية","url":"https://rss.dw.com/rdf/rss-ar-all"},
+{"name":"يورونيوز","url":"https://arabic.euronews.com/rss"},
+{"name":"وكالة الأناضول","url":"https://www.aa.com.tr/ar/rss/default?cat=live"},
+{"name":"هسبريس","url":"https://www.hespress.com/feed"},
+{"name":"اندبندنت عربية","url":"https://www.independentarabia.com/rss.xml"}
+]},
+{"id":"ar-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":3,"feeds":[
+{"name":"سكاي نيوز اقتصاد","url":"https://www.skynewsarabia.com/rss/business.xml"},
+{"name":"الشرق الأوسط اقتصاد","url":"https://aawsat.com/feed/economy"},
+{"name":"هسبريس اقتصاد","url":"https://www.hespress.com/economie/feed"}
+]},
+{"id":"ar-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":3,"feeds":[
+{"name":"سكاي نيوز رياضة","url":"https://www.skynewsarabia.com/rss/sport.xml"},
+{"name":"هسبريس رياضة","url":"https://www.hespress.com/sport/feed"},
+{"name":"Motorsport.com","url":"https://me.motorsport.com/rss/all/news/"}
+]},
+{"id":"ar-tech-culture","name":{"tr":"Teknoloji ve kültür","en":"Technology and culture","es":"Tecnología y cultura","ar":"تكنولوجيا وثقافة","de":"Technik und Kultur","fr":"Technologie et culture","it":"Tecnologia e cultura","pt":"Tecnologia e cultura","ru":"Технологии и культура"},"count":3,"feeds":[
+{"name":"سكاي نيوز تكنولوجيا","url":"https://www.skynewsarabia.com/rss/technology.xml"},
+{"name":"أراجيك","url":"https://www.arageek.com/feed"},
+{"name":"عالم التقنية","url":"https://www.tech-wd.com/wd/feed/"}
+]}
+]}

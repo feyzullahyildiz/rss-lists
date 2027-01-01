@@ -1,0 +1,16 @@
+{"version":1,"feeds":[
+{"name":"Diário As Beiras","url":"https://feeds.feedburner.com/asbeiras"},
+{"name":"Expresso","url":"https://rss.impresa.pt/feed/latest/expresso.rss"},
+{"name":"Expresso – SIC Notícias","url":"https://rss.impresa.pt/feed/latest/sicnot.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true"},
+{"name":"Expresso – True","url":"https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE,VIDEO,GALLERY,STREAM,PLAYLIST,EVENT,NEWSLETTER&limit=20&pubsubhub=true"},
+{"name":"Google News – Notícias principais","url":"https://news.google.com/atom?hl=pt-PT&ceid=PT:pt-150&gl=PT"},
+{"name":"IOL","url":"https://www.iol.pt/rss"},
+{"name":"Jornal de Negocios","url":"https://www.jornaldenegocios.pt/rss"},
+{"name":"Jornal Económico","url":"https://jornaleconomico.sapo.pt/feed/"},
+{"name":"Observador","url":"https://feeds.feedburner.com/obs-ultimas"},
+{"name":"Observador (2)","url":"https://observador.pt/feed/"},
+{"name":"prod-qt-images.s3.amazonaws.… – dn","url":"https://prod-qt-images.s3.amazonaws.com/production/dn/feed.xml"},
+{"name":"PÚBLICO","url":"http://feeds.feedburner.com/PublicoRSS"},
+{"name":"RTP","url":"https://www.rtp.pt/noticias/rss"},
+{"name":"SAPO 2025 SAPO","url":"https://www.sapo.pt/rss"}
+]}

@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"abc7NY","url":"https://abc7ny.com/feed/"},
+{"name":"amNewYork","url":"https://www.amny.com/feed/"},
+{"name":"Bronx Times","url":"https://www.bxtimes.com/feed/"},
+{"name":"CBS News","url":"https://www.cbsnews.com/latest/rss/main"},
+{"name":"City & State New York","url":"https://www.cityandstateny.com/rss/all/"},
+{"name":"Curbed","url":"https://www.curbed.com/feeds/full-content.rss"},
+{"name":"Eater NY","url":"https://ny.eater.com/rss/index.xml"},
+{"name":"FOX 5 NY","url":"https://www.fox5ny.com/rss/category/news"},
+{"name":"Google News – NYC","url":"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=NYC"},
+{"name":"Gothamist","url":"https://gothamist.com/feed"},
+{"name":"Hell Gate","url":"https://hellgatenyc.com/all-posts/rss"},
+{"name":"NBC New York","url":"https://www.nbcnewyork.com/?rss=y"},
+{"name":"New York Focus","url":"https://nysfocus.com/feed"},
+{"name":"Newsday","url":"https://www.newsday.com/api/rss/recent"},
+{"name":"NYC Headlines","url":"http://www.ny1.com/services/contentfeed.nyc%7Call-boroughs%7Cnews.landing.rss"},
+{"name":"Queens Daily Eagle","url":"https://queenseagle.com/all?format=rss"},
+{"name":"silive.com","url":"https://www.silive.com/arc/outboundfeeds/rss/?outputType=xml"},
+{"name":"Streetsblog New York City","url":"https://nyc.streetsblog.org/feed"},
+{"name":"The City Reporter","url":"https://www.thecity.nyc/feed/"},
+{"name":"The New York Times – New York, Nyregion","url":"https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/nyregion/rss.xml"},
+{"name":"The New York Times – New York, NYRegion (2)","url":"https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"}
+]}

@@ -1,0 +1,21 @@
+{"version":1,"feeds":[
+{"name":"DER SPIEGEL – Flensburg","url":"https://www.spiegel.de/thema/flensburg/index.rss"},
+{"name":"DER SPIEGEL – Kiel","url":"https://www.spiegel.de/thema/kiel/index.rss"},
+{"name":"DER SPIEGEL – Lübeck","url":"https://www.spiegel.de/thema/luebeck/index.rss"},
+{"name":"DER SPIEGEL – Schleswig-Holstein","url":"https://www.spiegel.de/thema/schleswig_holstein/index.rss"},
+{"name":"DIE ZEIT – Schleswig-Holstein-Nachrichten","url":"https://newsfeed.zeit.de/thema/schleswig-holstein"},
+{"name":"fla.de","url":"https://www.fla.de/rss"},
+{"name":"HL-live.de","url":"https://www.hl-live.de/aktuell/rss/HL-live.xml"},
+{"name":"HL-live.de – Komplett","url":"https://www.hl-live.de/aktuell/rss/komplett.xml"},
+{"name":"Husum-Online Nachrichten","url":"https://husum-online.de/rss"},
+{"name":"KN","url":"https://www.kn-online.de/arc/outboundfeeds/rss/"},
+{"name":"LN","url":"https://www.ln-online.de/arc/outboundfeeds/rss/"},
+{"name":"NDR – Nachrichten aus Schleswig-Holstein","url":"https://www.ndr.de/nachrichten/schleswig-holstein/index~rss2.xml"},
+{"name":"NDR – Sport im Norden","url":"https://www.ndr.de/sport/index~rss2.xml"},
+{"name":"Neue kiel.de-Meldungen","url":"https://www.kiel.de/de/politik_verwaltung/_rss/rss.php"},
+{"name":"Pressemitteilungen der Hansestadt Lübeck","url":"https://www.luebeck.de/apps/feeds/rss"},
+{"name":"shz","url":"https://www.shz.de/rss"},
+{"name":"t-online – Aktuelle News & Infos aus…","url":"https://www.t-online.de/region/schleswig-holstein/feed.rss"},
+{"name":"t-online – Kiel","url":"https://www.t-online.de/region/kiel/feed.rss"},
+{"name":"Tagesschau – Regionalnachrichten aus…","url":"https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml"}
+]}

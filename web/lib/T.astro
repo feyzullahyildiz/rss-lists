@@ -1,0 +1,6 @@
+---
+/* Dokuz dildeki yazı: Türkçesi sayfada hazır durur, web/client.js seçilen dile çevirir. */
+const { as: Tag = "span", text, n, ...rest } = Astro.props;
+const html = (text.tr ?? text.en).replace("#", n?.toLocaleString("tr") ?? "");
+---
+<Tag data-i18n={JSON.stringify(text)} data-n={n} {...rest} set:html={html} />

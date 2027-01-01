@@ -1,0 +1,20 @@
+{"version":1,"feeds":[
+{"name":"Abc News","url":"https://abcnews.al/feed/"},
+{"name":"Agjencia Telegrafike Shqiptare","url":"https://ata.gov.al/feed/"},
+{"name":"BoldNews.al","url":"https://boldnews.al/feed/"},
+{"name":"bota.al","url":"https://bota.al/feed/"},
+{"name":"Euronews Albania","url":"https://euronews.al/feed/"},
+{"name":"FAX.AL","url":"https://fax.al/rss/shqiperi"},
+{"name":"GAZETA EURO ALBANIA","url":"https://euroalbania.al/feed/"},
+{"name":"Gazeta SOT","url":"https://sot.com.al/feed/"},
+{"name":"GAZETA STANDARD","url":"https://www.standard.al/feed/"},
+{"name":"GIJOTINA","url":"https://gijotina.com/feed/"},
+{"name":"JavaNews.al","url":"https://javanews.al/feed/"},
+{"name":"Lajme.al","url":"https://www.lajme.al/feed/"},
+{"name":"NEWS 24","url":"https://www.news24.al/feed/"},
+{"name":"Reporter.al","url":"https://www.reporter.al/feed/"},
+{"name":"Revista Monitor","url":"https://monitor.al/feed"},
+{"name":"RTSH","url":"https://rtsh.al/feed"},
+{"name":"Tirana Times","url":"https://www.tiranatimes.com/feed/"},
+{"name":"Tirana Today","url":"https://tiranatoday.al/feed/"}
+]}

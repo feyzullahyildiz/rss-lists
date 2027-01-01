@@ -1,0 +1,11 @@
+{"version":1,"categories":[
+{"id":"tr","name":{"tr":"Türkçe","en":"Turkish","es":"Turco","ar":"التركية","de":"Türkisch","fr":"Turc","it":"Turco","pt":"Turco","ru":"Турецкий"},"lang":"tr","count":36,"file":"curated/tr.json"},
+{"id":"en","name":{"tr":"İngilizce","en":"English","es":"Inglés","ar":"الإنجليزية","de":"Englisch","fr":"Anglais","it":"Inglese","pt":"Inglês","ru":"Английский"},"lang":"en","count":35,"file":"curated/en.json"},
+{"id":"es","name":{"tr":"İspanyolca","en":"Spanish","es":"Español","ar":"الإسبانية","de":"Spanisch","fr":"Espagnol","it":"Spagnolo","pt":"Espanhol","ru":"Испанский"},"lang":"es","count":21,"file":"curated/es.json"},
+{"id":"ar","name":{"tr":"Arapça","en":"Arabic","es":"Árabe","ar":"العربية","de":"Arabisch","fr":"Arabe","it":"Arabo","pt":"Árabe","ru":"Арабский"},"lang":"ar","count":20,"file":"curated/ar.json"},
+{"id":"de","name":{"tr":"Almanca","en":"German","es":"Alemán","ar":"الألمانية","de":"Deutsch","fr":"Allemand","it":"Tedesco","pt":"Alemão","ru":"Немецкий"},"lang":"de","count":23,"file":"curated/de.json"},
+{"id":"fr","name":{"tr":"Fransızca","en":"French","es":"Francés","ar":"الفرنسية","de":"Französisch","fr":"Français","it":"Francese","pt":"Francês","ru":"Французский"},"lang":"fr","count":22,"file":"curated/fr.json"},
+{"id":"it","name":{"tr":"İtalyanca","en":"Italian","es":"Italiano","ar":"الإيطالية","de":"Italienisch","fr":"Italien","it":"Italiano","pt":"Italiano","ru":"Итальянский"},"lang":"it","count":12,"file":"curated/it.json"},
+{"id":"pt","name":{"tr":"Portekizce","en":"Portuguese","es":"Portugués","ar":"البرتغالية","de":"Portugiesisch","fr":"Portugais","it":"Portoghese","pt":"Português","ru":"Португальский"},"lang":"pt","count":16,"file":"curated/pt.json"},
+{"id":"ru","name":{"tr":"Rusça","en":"Russian","es":"Ruso","ar":"الروسية","de":"Russisch","fr":"Russe","it":"Russo","pt":"Russo","ru":"Русский"},"lang":"ru","count":14,"file":"curated/ru.json"}
+]}

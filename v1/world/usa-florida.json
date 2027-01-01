@@ -1,0 +1,20 @@
+{"version":1,"feeds":[
+{"name":"Disney Parks Blog","url":"https://disneyparksblog.com/feed/"},
+{"name":"Florida Daily","url":"https://floridadaily.com/feed"},
+{"name":"Florida Gators","url":"https://floridagators.com/rss"},
+{"name":"Florida Keys Weekly Newspapers","url":"https://keysweekly.com/feed/"},
+{"name":"FloridaRealtors","url":"https://www.floridarealtors.org/news-media/rss.xml"},
+{"name":"Local News","url":"https://www.wptv.com/news/local-news.rss"},
+{"name":"NASA – Kennedy Space Center","url":"https://www.nasa.gov/centers-and-facilities/kennedy/feed/"},
+{"name":"NBC 6 South Florida","url":"https://www.nbcmiami.com/?rss=y"},
+{"name":"nps.gov – Everglades National Park","url":"https://www.nps.gov/feeds/getNewsRSS.htm?id=ever"},
+{"name":"Spaceflight Now","url":"https://spaceflightnow.com/feed"},
+{"name":"UCF Today","url":"https://www.ucf.edu/news/feed/"},
+{"name":"USF News","url":"https://www.usf.edu/news/rss.ashx?dir=/news/&limit=12"},
+{"name":"WFLA","url":"https://www.wfla.com/feed/"},
+{"name":"WJXT News4JAX","url":"https://www.news4jax.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml&size=10"},
+{"name":"WKMG News 6 & ClickOrlando","url":"https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/?outputType=xml&size=10"},
+{"name":"WPLG – Local","url":"https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml"},
+{"name":"WPLG – Sports","url":"https://www.local10.com/arc/outboundfeeds/rss/category/sports/?outputType=xml"},
+{"name":"WSVN 7News","url":"https://wsvn.com/feed/"}
+]}

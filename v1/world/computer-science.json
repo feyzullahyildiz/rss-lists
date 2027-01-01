@@ -1,0 +1,18 @@
+{"version":1,"feeds":[
+{"name":"11011110.github.io","url":"https://11011110.github.io/blog/feed.xml"},
+{"name":"ACM TechNews","url":"https://news.content.smithbucklin.com/acm/TechNews_rss.xml"},
+{"name":"Computational Complexity","url":"https://blog.computationalcomplexity.org/feeds/posts/default"},
+{"name":"Computational Complexity (2)","url":"https://blog.computationalcomplexity.org/feeds/posts/default?alt=rss"},
+{"name":"Department of Computer Science","url":"https://lbscomputerscience.blogspot.com/feeds/posts/default"},
+{"name":"Knowing and Doing","url":"https://www.cs.uni.edu/~wallingf/blog/index.xml"},
+{"name":"MIT News – Computer science and technology","url":"https://news.mit.edu/rss/topic/computers"},
+{"name":"Quanta Magazine – Computer Science","url":"https://www.quantamagazine.org/computer-science/feed/"},
+{"name":"research from Google","url":"https://research.google/blog/rss/"},
+{"name":"ScienceDaily – Computer Science News","url":"https://www.sciencedaily.com/rss/computers_math/computer_science.xml"},
+{"name":"ScienceDirect Publication – Computer…","url":"http://rss.sciencedirect.com/publication/science/15740137"},
+{"name":"Shtetl-Optimized","url":"https://scottaaronson.blog/?feed=rss2"},
+{"name":"Tech Topics – Computing & Networks","url":"https://techxplore.com/rss-feed/breaking/computer-sciences-news/"},
+{"name":"Theory Announcements","url":"https://dmatheorynet.blogspot.com/feeds/posts/default"},
+{"name":"Turing's Invisible Hand","url":"https://agtb.wordpress.com/feed/"},
+{"name":"Windows On Theory","url":"https://windowsontheory.org/feed/"}
+]}

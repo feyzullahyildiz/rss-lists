@@ -1,0 +1,13 @@
+{"version":1,"feeds":[
+{"name":"ABC13","url":"https://www.abc13.com/rss/"},
+{"name":"Houston Public Media","url":"https://www.houstonpublicmedia.org/feed/"},
+{"name":"Houston Strategies","url":"http://houstonstrategies.blogspot.com/feeds/posts/default"},
+{"name":"KETK.com","url":"https://www.ketk.com/feed/"},
+{"name":"KXAN Austin","url":"https://www.kxan.com/feed/"},
+{"name":"NBC 5 Dallas-Fort Worth","url":"https://www.nbcdfw.com/rss/"},
+{"name":"Texas Metro News","url":"https://www.texasmetronews.com/feed/"},
+{"name":"Texas Standard","url":"https://kutkutx.studio/category/texas-standard/feed"},
+{"name":"Texas Standard (2)","url":"https://www.texasstandard.org/feed/"},
+{"name":"The Texas Observer","url":"https://www.texasobserver.org/feed/"},
+{"name":"The Texas Tribune","url":"https://feeds.texastribune.org/feeds/main/"}
+]}

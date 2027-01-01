@@ -1,0 +1,19 @@
+{"version":1,"feeds":[
+{"name":"BBC – Sport","url":"https://feeds.bbci.co.uk/sport/cycling/rss.xml"},
+{"name":"BikeBiz","url":"https://bikebiz.com/feed/"},
+{"name":"BikeRumor","url":"https://bikerumor.com/feed/"},
+{"name":"Canadian Cycling Magazine","url":"https://cyclingmagazine.ca/feed/"},
+{"name":"Cycling Weekly in News","url":"https://www.cyclingweekly.com/feeds/tag/news"},
+{"name":"Cyclingflash","url":"https://cyclingflash.com/en-rss.xml"},
+{"name":"CyclingNews","url":"https://airedale.futurecdn.net/feeds/en_US_feed_271bdec3.rss"},
+{"name":"Cyclist","url":"https://www.cyclist.co.uk/feed"},
+{"name":"Escape Collective","url":"https://escapecollective.com/rss/"},
+{"name":"Google News – cycling","url":"https://news.google.com/rss/search?q=cycling&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – Giro d'Italia","url":"https://news.google.com/rss/search?q=Giro+d%27Italia&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – Tour de France","url":"https://news.google.com/rss/search?q=Tour+de+France&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – Vuelta a España","url":"https://news.google.com/rss/search?q=Vuelta+a+Espa%C3%B1a&hl=en-US&gl=US&ceid=US:en"},
+{"name":"NBC Sports – Cycling","url":"https://www.nbcsports.com/cycling.atom"},
+{"name":"PEZCycling News","url":"https://pezcyclingnews.com/feed/"},
+{"name":"The Guardian – Cycling","url":"https://www.theguardian.com/sport/cycling/rss"},
+{"name":"Velo","url":"https://cyclingtips.com/feed/"}
+]}

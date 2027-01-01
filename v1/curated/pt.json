@@ -1,0 +1,28 @@
+{"version":1,"categories":[
+{"id":"pt-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":8,"feeds":[
+{"name":"G1","url":"https://g1.globo.com/rss/g1/"},
+{"name":"BBC Brasil","url":"https://feeds.bbci.co.uk/portuguese/rss.xml"},
+{"name":"Folha de S.Paulo","url":"https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"},
+{"name":"CNN Brasil","url":"https://www.cnnbrasil.com.br/feed/"},
+{"name":"Observador","url":"https://observador.pt/feed/"},
+{"name":"RTP","url":"https://www.rtp.pt/noticias/rss"},
+{"name":"DW Brasil","url":"https://rss.dw.com/rdf/rss-br-all"},
+{"name":"Euronews","url":"https://pt.euronews.com/rss"}
+]},
+{"id":"pt-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":2,"feeds":[
+{"name":"G1 Economia","url":"https://g1.globo.com/rss/g1/economia/"},
+{"name":"InfoMoney","url":"https://www.infomoney.com.br/feed/"}
+]},
+{"id":"pt-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":2,"feeds":[
+{"name":"ge","url":"https://ge.globo.com/rss/ge/"},
+{"name":"Motorsport.com","url":"https://motorsport.uol.com.br/rss/all/news/"}
+]},
+{"id":"pt-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":3,"feeds":[
+{"name":"Tecnoblog","url":"https://tecnoblog.net/feed/"},
+{"name":"Canaltech","url":"https://canaltech.com.br/rss/"},
+{"name":"Olhar Digital","url":"https://olhardigital.com.br/feed/"}
+]},
+{"id":"pt-science","name":{"tr":"Bilim","en":"Science","es":"Ciencia","ar":"علوم","de":"Wissen","fr":"Sciences","it":"Scienza","pt":"Ciência","ru":"Наука"},"count":1,"feeds":[
+{"name":"Superinteressante","url":"https://super.abril.com.br/feed/"}
+]}
+]}

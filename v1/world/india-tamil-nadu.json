@@ -1,0 +1,8 @@
+{"version":1,"feeds":[
+{"name":"BBC – தமிழ்","url":"https://feeds.bbci.co.uk/tamil/rss.xml"},
+{"name":"dailythanthi","url":"https://www.dailythanthi.com/feed"},
+{"name":"India News","url":"https://www.vikatan.com/api/v1/collections/india-news.rss?&time-period=last-24-hours"},
+{"name":"malaimurasu","url":"https://www.malaimurasu.com/feed"},
+{"name":"Oneindia Tamil","url":"https://tamil.oneindia.com/rss/feeds/tamil-news-fb.xml"},
+{"name":"The Indian Express – Chennai","url":"https://indianexpress.com/section/cities/chennai/feed/"}
+]}

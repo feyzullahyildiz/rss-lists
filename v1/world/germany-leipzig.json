@@ -1,0 +1,19 @@
+{"version":1,"feeds":[
+{"name":"Du bist Halle","url":"https://dubisthalle.de/feed"},
+{"name":"Frizz Leipzig","url":"https://leipzig-frizz.de/api/rss/content.rss"},
+{"name":"Kreuzer Leipzig","url":"https://kreuzer-leipzig.de/feed"},
+{"name":"leipzig.de","url":"https://www.leipzig.de/newsfeed/rss.xml"},
+{"name":"Leipziger Blog","url":"https://www.l.de/rss/l-blog/mobilitaet/"},
+{"name":"Leipziger Zeitung","url":"https://www.l-iz.de/en/feed"},
+{"name":"LVZ – Leipzig","url":"https://www.lvz.de/arc/outboundfeeds/rss/category/lokales/leipzig/"},
+{"name":"LVZ – Outboundfeeds","url":"https://www.lvz.de/arc/outboundfeeds/rss/"},
+{"name":"MDR – Nachrichten für Sachsen","url":"https://www.mdr.de/nachrichten/index-rss.xml"},
+{"name":"Radio CORAX","url":"https://radiocorax.de/feed"},
+{"name":"RadioBlau","url":"https://www.radioblau.de/rss"},
+{"name":"schwarzes-leipzig.info – Neuigkeiten","url":"https://schwarzes-leipzig.info/rss/forums/1-neuigkeiten/"},
+{"name":"schwarzes-leipzig.info – Veranstaltungen","url":"https://schwarzes-leipzig.info/rss/calendar/1-veranstaltungen/"},
+{"name":"SZ – Leipzig","url":"https://www.saechsische.de/arc/outboundfeeds/rss/category/lokales/leipzig"},
+{"name":"SZ – Leipzig lk","url":"https://www.saechsische.de/arc/outboundfeeds/rss/category/lokales/leipzig-lk"},
+{"name":"SZ – Nordsachsen","url":"https://www.saechsische.de/arc/outboundfeeds/rss/category/lokales/nordsachsen"},
+{"name":"Universität Leipzig","url":"https://www.uni-leipzig.de/universitaet/service/medien-und-kommunikation/newsportal/feed.rss"}
+]}

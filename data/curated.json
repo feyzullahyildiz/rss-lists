@@ -1,0 +1,1680 @@
+{
+ "languages": [
+  {
+   "lang": "tr",
+   "name": {
+    "tr": "Türkçe",
+    "en": "Turkish",
+    "es": "Turco",
+    "ar": "التركية",
+    "de": "Türkisch",
+    "fr": "Turc",
+    "it": "Turco",
+    "pt": "Turco",
+    "ru": "Турецкий"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/manset_articles.rss"
+      },
+      {
+       "name": "BBC Türkçe",
+       "url": "https://feeds.bbci.co.uk/turkce/rss.xml"
+      },
+      {
+       "name": "NTV",
+       "url": "https://www.ntv.com.tr/gundem.rss"
+      },
+      {
+       "name": "Habertürk",
+       "url": "https://www.haberturk.com/rss"
+      },
+      {
+       "name": "Anadolu Ajansı",
+       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel"
+      },
+      {
+       "name": "DW Türkçe",
+       "url": "https://rss.dw.com/rdf/rss-tur-all"
+      },
+      {
+       "name": "Euronews Türkçe",
+       "url": "https://tr.euronews.com/rss"
+      },
+      {
+       "name": "Independent Türkçe",
+       "url": "https://www.indyturk.com/rss.xml"
+      },
+      {
+       "name": "Hürriyet",
+       "url": "https://www.hurriyet.com.tr/rss/anasayfa"
+      },
+      {
+       "name": "Sözcü",
+       "url": "https://www.sozcu.com.tr/feeds-son-dakika"
+      },
+      {
+       "name": "Cumhuriyet",
+       "url": "https://www.cumhuriyet.com.tr/rss"
+      },
+      {
+       "name": "Sabah",
+       "url": "https://www.sabah.com.tr/rss/anasayfa.xml"
+      },
+      {
+       "name": "Yeni Şafak",
+       "url": "https://www.yenisafak.com/rss"
+      },
+      {
+       "name": "CNN Türk",
+       "url": "https://www.cnnturk.com/feed/rss/all/news"
+      },
+      {
+       "name": "GZT",
+       "url": "https://www.gzt.com/rss"
+      },
+      {
+       "name": "TGRT Haber",
+       "url": "https://www.tgrthaber.com/rss/gundem"
+      }
+     ]
+    },
+    {
+     "id": "world",
+     "name": {
+      "tr": "Dünya",
+      "en": "World",
+      "es": "Mundo",
+      "ar": "العالم",
+      "de": "Welt",
+      "fr": "Monde",
+      "it": "Mondo",
+      "pt": "Mundo",
+      "ru": "Мир"
+     },
+     "feeds": [
+      {
+       "name": "NTV Dünya",
+       "url": "https://www.ntv.com.tr/dunya.rss"
+      },
+      {
+       "name": "AA Dünya",
+       "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "Bloomberg HT",
+       "url": "https://www.bloomberght.com/rss"
+      },
+      {
+       "name": "Dünya Gazetesi",
+       "url": "https://www.dunya.com/rss"
+      },
+      {
+       "name": "Ekonomim",
+       "url": "https://www.ekonomim.com/rss"
+      },
+      {
+       "name": "TRT Haber Ekonomi",
+       "url": "https://www.trthaber.com/ekonomi_articles.rss"
+      },
+      {
+       "name": "AA Ekonomi",
+       "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "AA Spor",
+       "url": "https://www.aa.com.tr/tr/rss/default?cat=spor"
+      },
+      {
+       "name": "Habertürk Spor",
+       "url": "https://www.haberturk.com/rss/spor.xml"
+      },
+      {
+       "name": "Hürriyet Spor",
+       "url": "https://www.hurriyet.com.tr/rss/spor"
+      },
+      {
+       "name": "A Spor",
+       "url": "https://www.aspor.com.tr/rss/anasayfa.xml"
+      },
+      {
+       "name": "Motorsport Türkiye",
+       "url": "https://tr.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Webtekno",
+       "url": "https://www.webtekno.com/rss.xml"
+      },
+      {
+       "name": "ShiftDelete.Net",
+       "url": "https://shiftdelete.net/feed"
+      },
+      {
+       "name": "DonanımHaber",
+       "url": "https://www.donanimhaber.com/rss/tum/"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Arkeofili",
+       "url": "https://arkeofili.com/feed/"
+      },
+      {
+       "name": "AA Bilim Teknoloji",
+       "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji"
+      },
+      {
+       "name": "TRT Haber Kültür Sanat",
+       "url": "https://www.trthaber.com/kultur_sanat_articles.rss"
+      },
+      {
+       "name": "Beyazperde",
+       "url": "https://www.beyazperde.com/rss/haberler.xml"
+      },
+      {
+       "name": "Listelist",
+       "url": "https://listelist.com/feed/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "name": {
+    "tr": "İngilizce",
+    "en": "English",
+    "es": "Inglés",
+    "ar": "الإنجليزية",
+    "de": "Englisch",
+    "fr": "Anglais",
+    "it": "Inglese",
+    "pt": "Inglês",
+    "ru": "Английский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "BBC News",
+       "url": "https://feeds.bbci.co.uk/news/rss.xml"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/international/rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://feeds.npr.org/1001/rss.xml"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.go.com/abcnews/topstories"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/latest/rss/main"
+      },
+      {
+       "name": "Sky News",
+       "url": "https://feeds.skynews.com/feeds/rss/home.xml"
+      }
+     ]
+    },
+    {
+     "id": "world",
+     "name": {
+      "tr": "Dünya",
+      "en": "World",
+      "es": "Mundo",
+      "ar": "العالم",
+      "de": "Welt",
+      "fr": "Monde",
+      "it": "Mondo",
+      "pt": "Mundo",
+      "ru": "Мир"
+     },
+     "feeds": [
+      {
+       "name": "BBC World",
+       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/xml/rss/all.xml"
+      },
+      {
+       "name": "DW",
+       "url": "https://rss.dw.com/rdf/rss-en-all"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/rss"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/rss"
+      },
+      {
+       "name": "The Independent",
+       "url": "https://www.independent.co.uk/news/world/rss"
+      },
+      {
+       "name": "Daily Sabah",
+       "url": "https://www.dailysabah.com/rss/home-page"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+      },
+      {
+       "name": "MarketWatch",
+       "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+      },
+      {
+       "name": "BBC Business",
+       "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "BBC Sport",
+       "url": "https://feeds.bbci.co.uk/sport/rss.xml"
+      },
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/espn/rss/news"
+      },
+      {
+       "name": "Sky Sports",
+       "url": "https://www.skysports.com/rss/12040"
+      },
+      {
+       "name": "CBS Sports",
+       "url": "https://www.cbssports.com/rss/headlines/"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://www.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/rss/index.xml"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://feeds.arstechnica.com/arstechnica/index"
+      },
+      {
+       "name": "WIRED",
+       "url": "https://www.wired.com/feed/rss"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/feed/"
+      },
+      {
+       "name": "Engadget",
+       "url": "https://www.engadget.com/rss.xml"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Space.com",
+       "url": "https://www.space.com/feeds.xml"
+      },
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/feed/"
+      },
+      {
+       "name": "Live Science",
+       "url": "https://www.livescience.com/feeds.xml"
+      },
+      {
+       "name": "New Scientist",
+       "url": "https://www.newscientist.com/feed/home/"
+      },
+      {
+       "name": "BBC Science",
+       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+      },
+      {
+       "name": "Guardian Culture",
+       "url": "https://www.theguardian.com/culture/rss"
+      },
+      {
+       "name": "Variety",
+       "url": "https://variety.com/feed/"
+      },
+      {
+       "name": "IGN",
+       "url": "https://feeds.feedburner.com/ign/all"
+      },
+      {
+       "name": "PetaPixel",
+       "url": "https://petapixel.com/feed/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "es",
+   "name": {
+    "tr": "İspanyolca",
+    "en": "Spanish",
+    "es": "Español",
+    "ar": "الإسبانية",
+    "de": "Spanisch",
+    "fr": "Espagnol",
+    "it": "Spagnolo",
+    "pt": "Espanhol",
+    "ru": "Испанский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "El País",
+       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+      },
+      {
+       "name": "BBC Mundo",
+       "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
+      },
+      {
+       "name": "El Mundo",
+       "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+      },
+      {
+       "name": "20minutos",
+       "url": "https://www.20minutos.es/rss/"
+      },
+      {
+       "name": "ABC",
+       "url": "https://www.abc.es/rss/2.0/portada/"
+      },
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://es.euronews.com/rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/es/rss"
+      },
+      {
+       "name": "DW Español",
+       "url": "https://rss.dw.com/rdf/rss-sp-all"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "Cinco Días",
+       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "AS",
+       "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/portada"
+      },
+      {
+       "name": "Marca",
+       "url": "https://e00-marca.uecdn.es/rss/portada.xml"
+      },
+      {
+       "name": "Mundo Deportivo",
+       "url": "https://www.mundodeportivo.com/rss/home.xml"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://es.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Xataka",
+       "url": "https://www.xataka.com/feedburner.xml"
+      },
+      {
+       "name": "Hipertextual",
+       "url": "https://hipertextual.com/feed"
+      },
+      {
+       "name": "Genbeta",
+       "url": "https://www.genbeta.com/feedburner.xml"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Muy Interesante",
+       "url": "https://www.muyinteresante.com/feed/"
+      },
+      {
+       "name": "El País Ciencia",
+       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"
+      },
+      {
+       "name": "El País Cultura",
+       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"
+      },
+      {
+       "name": "Espinof",
+       "url": "https://www.espinof.com/feedburner.xml"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "name": {
+    "tr": "Arapça",
+    "en": "Arabic",
+    "es": "Árabe",
+    "ar": "العربية",
+    "de": "Arabisch",
+    "fr": "Arabe",
+    "it": "Arabo",
+    "pt": "Árabe",
+    "ru": "Арабский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "الجزيرة",
+       "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+      },
+      {
+       "name": "BBC عربي",
+       "url": "https://feeds.bbci.co.uk/arabic/rss.xml"
+      },
+      {
+       "name": "سكاي نيوز عربية",
+       "url": "https://www.skynewsarabia.com/rss"
+      },
+      {
+       "name": "CNN بالعربية",
+       "url": "https://arabic.cnn.com/api/v1/rss/rss.xml"
+      },
+      {
+       "name": "الشرق الأوسط",
+       "url": "https://aawsat.com/feed"
+      },
+      {
+       "name": "فرانس 24",
+       "url": "https://www.france24.com/ar/rss"
+      },
+      {
+       "name": "DW عربية",
+       "url": "https://rss.dw.com/rdf/rss-ar-all"
+      },
+      {
+       "name": "يورونيوز",
+       "url": "https://arabic.euronews.com/rss"
+      },
+      {
+       "name": "وكالة الأناضول",
+       "url": "https://www.aa.com.tr/ar/rss/default?cat=live"
+      },
+      {
+       "name": "هسبريس",
+       "url": "https://www.hespress.com/feed"
+      },
+      {
+       "name": "اندبندنت عربية",
+       "url": "https://www.independentarabia.com/rss.xml"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "سكاي نيوز اقتصاد",
+       "url": "https://www.skynewsarabia.com/rss/business.xml"
+      },
+      {
+       "name": "الشرق الأوسط اقتصاد",
+       "url": "https://aawsat.com/feed/economy"
+      },
+      {
+       "name": "هسبريس اقتصاد",
+       "url": "https://www.hespress.com/economie/feed"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "سكاي نيوز رياضة",
+       "url": "https://www.skynewsarabia.com/rss/sport.xml"
+      },
+      {
+       "name": "هسبريس رياضة",
+       "url": "https://www.hespress.com/sport/feed"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://me.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech-culture",
+     "name": {
+      "tr": "Teknoloji ve kültür",
+      "en": "Technology and culture",
+      "es": "Tecnología y cultura",
+      "ar": "تكنولوجيا وثقافة",
+      "de": "Technik und Kultur",
+      "fr": "Technologie et culture",
+      "it": "Tecnologia e cultura",
+      "pt": "Tecnologia e cultura",
+      "ru": "Технологии и культура"
+     },
+     "feeds": [
+      {
+       "name": "سكاي نيوز تكنولوجيا",
+       "url": "https://www.skynewsarabia.com/rss/technology.xml"
+      },
+      {
+       "name": "أراجيك",
+       "url": "https://www.arageek.com/feed"
+      },
+      {
+       "name": "عالم التقنية",
+       "url": "https://www.tech-wd.com/wd/feed/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "name": {
+    "tr": "Almanca",
+    "en": "German",
+    "es": "Alemán",
+    "ar": "الألمانية",
+    "de": "Deutsch",
+    "fr": "Allemand",
+    "it": "Tedesco",
+    "pt": "Alemão",
+    "ru": "Немецкий"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/index~rss2.xml"
+      },
+      {
+       "name": "Der Spiegel",
+       "url": "https://www.spiegel.de/schlagzeilen/index.rss"
+      },
+      {
+       "name": "Die Zeit",
+       "url": "https://newsfeed.zeit.de/index"
+      },
+      {
+       "name": "FAZ",
+       "url": "https://www.faz.net/rss/aktuell/"
+      },
+      {
+       "name": "Süddeutsche Zeitung",
+       "url": "https://rss.sueddeutsche.de/rss/Topthemen"
+      },
+      {
+       "name": "ntv",
+       "url": "https://www.n-tv.de/rss"
+      },
+      {
+       "name": "Welt",
+       "url": "https://www.welt.de/feeds/latest.rss"
+      },
+      {
+       "name": "DW",
+       "url": "https://rss.dw.com/rdf/rss-de-all"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://de.euronews.com/rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://rss.orf.at/news.xml"
+      },
+      {
+       "name": "NZZ",
+       "url": "https://www.nzz.ch/recent.rss"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "Handelsblatt",
+       "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen"
+      },
+      {
+       "name": "WirtschaftsWoche",
+       "url": "https://www.wiwo.de/contentexport/feed/rss/schlagzeilen"
+      },
+      {
+       "name": "ntv Wirtschaft",
+       "url": "https://www.n-tv.de/wirtschaft/rss"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/index~rss2.xml"
+      },
+      {
+       "name": "ntv Sport",
+       "url": "https://www.n-tv.de/sport/rss"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://de.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/rss/heise-atom.xml"
+      },
+      {
+       "name": "Golem",
+       "url": "https://rss.golem.de/rss.php?feed=RSS2.0"
+      },
+      {
+       "name": "t3n",
+       "url": "https://t3n.de/rss.xml"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Spektrum",
+       "url": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406"
+      },
+      {
+       "name": "ntv Wissen",
+       "url": "https://www.n-tv.de/wissen/rss"
+      },
+      {
+       "name": "Spiegel Kultur",
+       "url": "https://www.spiegel.de/kultur/index.rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "name": {
+    "tr": "Fransızca",
+    "en": "French",
+    "es": "Francés",
+    "ar": "الفرنسية",
+    "de": "Französisch",
+    "fr": "Français",
+    "it": "Francese",
+    "pt": "Francês",
+    "ru": "Французский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/rss/une.xml"
+      },
+      {
+       "name": "Franceinfo",
+       "url": "https://www.francetvinfo.fr/titres.rss"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/fr/rss"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/rss"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/rss/news-24-7/"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/feeds/rss-une.xml"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://fr.euronews.com/rss"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "BFM Business",
+       "url": "https://www.bfmtv.com/rss/economie/"
+      },
+      {
+       "name": "Le Figaro Économie",
+       "url": "https://www.lefigaro.fr/rss/figaro_economie.xml"
+      },
+      {
+       "name": "Le Monde Économie",
+       "url": "https://www.lemonde.fr/economie/rss_full.xml"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "L'Équipe",
+       "url": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+      },
+      {
+       "name": "RMC Sport",
+       "url": "https://rmcsport.bfmtv.com/rss/fil-sport/"
+      },
+      {
+       "name": "Le Monde Sport",
+       "url": "https://www.lemonde.fr/sport/rss_full.xml"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://fr.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/feed/"
+      },
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/feed/"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/feed"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/rss/actualites.xml"
+      },
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/rss.xml"
+      },
+      {
+       "name": "Le Monde Culture",
+       "url": "https://www.lemonde.fr/culture/rss_full.xml"
+      },
+      {
+       "name": "AlloCiné",
+       "url": "https://www.allocine.fr/rss/news.xml"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "it",
+   "name": {
+    "tr": "İtalyanca",
+    "en": "Italian",
+    "es": "Italiano",
+    "ar": "الإيطالية",
+    "de": "Italienisch",
+    "fr": "Italien",
+    "it": "Italiano",
+    "pt": "Italiano",
+    "ru": "Итальянский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "ANSA",
+       "url": "https://www.ansa.it/sito/ansait_rss.xml"
+      },
+      {
+       "name": "la Repubblica",
+       "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml"
+      },
+      {
+       "name": "Il Sole 24 Ore",
+       "url": "https://www.ilsole24ore.com/rss/italia.xml"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://it.euronews.com/rss"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "Il Sole 24 Ore Economia",
+       "url": "https://www.ilsole24ore.com/rss/economia.xml"
+      },
+      {
+       "name": "ANSA Economia",
+       "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "ANSA Sport",
+       "url": "https://www.ansa.it/sito/notizie/sport/sport_rss.xml"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://it.motorsport.com/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Punto Informatico",
+       "url": "https://www.punto-informatico.it/feed/"
+      },
+      {
+       "name": "HDblog",
+       "url": "https://www.hdblog.it/feed/"
+      }
+     ]
+    },
+    {
+     "id": "science-culture",
+     "name": {
+      "tr": "Bilim ve kültür",
+      "en": "Science and culture",
+      "es": "Ciencia y cultura",
+      "ar": "علوم وثقافة",
+      "de": "Wissen und Kultur",
+      "fr": "Sciences et culture",
+      "it": "Scienza e cultura",
+      "pt": "Ciência e cultura",
+      "ru": "Наука и культура"
+     },
+     "feeds": [
+      {
+       "name": "Focus",
+       "url": "https://www.focus.it/rss"
+      },
+      {
+       "name": "ANSA Cultura",
+       "url": "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "name": {
+    "tr": "Portekizce",
+    "en": "Portuguese",
+    "es": "Portugués",
+    "ar": "البرتغالية",
+    "de": "Portugiesisch",
+    "fr": "Portugais",
+    "it": "Portoghese",
+    "pt": "Português",
+    "ru": "Португальский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "G1",
+       "url": "https://g1.globo.com/rss/g1/"
+      },
+      {
+       "name": "BBC Brasil",
+       "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"
+      },
+      {
+       "name": "Folha de S.Paulo",
+       "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+      },
+      {
+       "name": "CNN Brasil",
+       "url": "https://www.cnnbrasil.com.br/feed/"
+      },
+      {
+       "name": "Observador",
+       "url": "https://observador.pt/feed/"
+      },
+      {
+       "name": "RTP",
+       "url": "https://www.rtp.pt/noticias/rss"
+      },
+      {
+       "name": "DW Brasil",
+       "url": "https://rss.dw.com/rdf/rss-br-all"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://pt.euronews.com/rss"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "G1 Economia",
+       "url": "https://g1.globo.com/rss/g1/economia/"
+      },
+      {
+       "name": "InfoMoney",
+       "url": "https://www.infomoney.com.br/feed/"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "ge",
+       "url": "https://ge.globo.com/rss/ge/"
+      },
+      {
+       "name": "Motorsport.com",
+       "url": "https://motorsport.uol.com.br/rss/all/news/"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Tecnoblog",
+       "url": "https://tecnoblog.net/feed/"
+      },
+      {
+       "name": "Canaltech",
+       "url": "https://canaltech.com.br/rss/"
+      },
+      {
+       "name": "Olhar Digital",
+       "url": "https://olhardigital.com.br/feed/"
+      }
+     ]
+    },
+    {
+     "id": "science",
+     "name": {
+      "tr": "Bilim",
+      "en": "Science",
+      "es": "Ciencia",
+      "ar": "علوم",
+      "de": "Wissen",
+      "fr": "Sciences",
+      "it": "Scienza",
+      "pt": "Ciência",
+      "ru": "Наука"
+     },
+     "feeds": [
+      {
+       "name": "Superinteressante",
+       "url": "https://super.abril.com.br/feed/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "name": {
+    "tr": "Rusça",
+    "en": "Russian",
+    "es": "Ruso",
+    "ar": "الروسية",
+    "de": "Russisch",
+    "fr": "Russe",
+    "it": "Russo",
+    "pt": "Russo",
+    "ru": "Русский"
+   },
+   "topics": [
+    {
+     "id": "news",
+     "name": {
+      "tr": "Gündem",
+      "en": "Top stories",
+      "es": "Actualidad",
+      "ar": "أخبار",
+      "de": "Nachrichten",
+      "fr": "Actualités",
+      "it": "Notizie",
+      "pt": "Notícias",
+      "ru": "Новости"
+     },
+     "feeds": [
+      {
+       "name": "Русская служба Би-би-си",
+       "url": "https://feeds.bbci.co.uk/russian/rss.xml"
+      },
+      {
+       "name": "DW",
+       "url": "https://rss.dw.com/rdf/rss-ru-all"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://ru.euronews.com/rss"
+      },
+      {
+       "name": "Медуза",
+       "url": "https://meduza.io/rss/all"
+      },
+      {
+       "name": "Лента.ру",
+       "url": "https://lenta.ru/rss/news"
+      },
+      {
+       "name": "РБК",
+       "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"
+      }
+     ]
+    },
+    {
+     "id": "business",
+     "name": {
+      "tr": "Ekonomi",
+      "en": "Business",
+      "es": "Economía",
+      "ar": "اقتصاد",
+      "de": "Wirtschaft",
+      "fr": "Économie",
+      "it": "Economia",
+      "pt": "Economia",
+      "ru": "Экономика"
+     },
+     "feeds": [
+      {
+       "name": "Ведомости",
+       "url": "https://www.vedomosti.ru/rss/news"
+      }
+     ]
+    },
+    {
+     "id": "sport",
+     "name": {
+      "tr": "Spor",
+      "en": "Sport",
+      "es": "Deportes",
+      "ar": "رياضة",
+      "de": "Sport",
+      "fr": "Sport",
+      "it": "Sport",
+      "pt": "Esporte",
+      "ru": "Спорт"
+     },
+     "feeds": [
+      {
+       "name": "Чемпионат",
+       "url": "https://www.championat.com/rss/news/"
+      },
+      {
+       "name": "Sports.ru",
+       "url": "https://www.sports.ru/rss/all_news.xml"
+      }
+     ]
+    },
+    {
+     "id": "tech",
+     "name": {
+      "tr": "Teknoloji",
+      "en": "Technology",
+      "es": "Tecnología",
+      "ar": "تكنولوجيا",
+      "de": "Technik",
+      "fr": "Technologie",
+      "it": "Tecnologia",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+     },
+     "feeds": [
+      {
+       "name": "Хабр",
+       "url": "https://habr.com/ru/rss/news/"
+      },
+      {
+       "name": "iXBT",
+       "url": "https://www.ixbt.com/export/news.rss"
+      },
+      {
+       "name": "3DNews",
+       "url": "https://3dnews.ru/news/rss/"
+      }
+     ]
+    },
+    {
+     "id": "science",
+     "name": {
+      "tr": "Bilim",
+      "en": "Science",
+      "es": "Ciencia",
+      "ar": "علوم",
+      "de": "Wissen",
+      "fr": "Sciences",
+      "it": "Scienza",
+      "pt": "Ciência",
+      "ru": "Наука"
+     },
+     "feeds": [
+      {
+       "name": "N + 1",
+       "url": "https://nplus1.ru/rss"
+      },
+      {
+       "name": "Naked Science",
+       "url": "https://naked-science.ru/feed"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

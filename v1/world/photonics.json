@@ -1,0 +1,19 @@
+{"version":1,"feeds":[
+{"name":"arxiv.org – cs.CV updates on arXiv.org","url":"http://rss.arxiv.org/rss/cs.CV"},
+{"name":"AZoOptics.com","url":"https://www.azooptics.com/syndication.axd"},
+{"name":"DPReview","url":"https://www.dpreview.com/feeds/news.xml"},
+{"name":"Machine Vision Journal","url":"https://www.machinevisionjournal.com/feed/"},
+{"name":"Metrology and Quality News","url":"https://metrology.news/feed/"},
+{"name":"MIT News – Computer vision","url":"https://news.mit.edu/topic/mitcomputer-vision-rss.xml"},
+{"name":"MIT News – in the Media","url":"https://news.mit.edu/rss-in-the-media/topic/computer-vision"},
+{"name":"Nature – Optical metrology","url":"https://www.nature.com/subjects/optical-metrology.rss"},
+{"name":"NVIDIA Blog – Computer Vision","url":"https://blogs.nvidia.com/blog/tag/computer-vision/feed/"},
+{"name":"OpenCV","url":"https://opencv.org/feed"},
+{"name":"opg.optica.org – Applied Optics","url":"https://opg.optica.org/rss/ao_feed.xml"},
+{"name":"opg.optica.org – Photonics Research","url":"https://opg.optica.org/rss/prj_feed.xml"},
+{"name":"Photonics.com – Spectra","url":"https://www.photonics.com/RSS.aspx?PID=5"},
+{"name":"Photonics.com – Vision Spectra","url":"https://www.photonics.com/RSS.aspx?PID=21"},
+{"name":"Phys.org – Optics & Photonics News","url":"https://phys.org/rss-feed/physics-news/optics-photonics/"},
+{"name":"The Imaging Source News","url":"https://www.theimagingsource.com/de-de/feed/news/"},
+{"name":"wileyindustrynews.com","url":"https://wileyindustrynews.com/en/rss/type/news/machine_vision"}
+]}

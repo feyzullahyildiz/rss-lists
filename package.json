@@ -1,0 +1,21 @@
+{
+  "name": "rss-lists",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "rss:fetch": "node scripts/fetch.js",
+    "rss:check": "node scripts/check.js",
+    "rss:build": "node scripts/build.js",
+    "dev": "astro dev",
+    "build": "astro build"
+  },
+  "dependencies": {
+    "entities": "^9.0.1"
+  },
+  "devDependencies": {
+    "astro": "^7.5.8"
+  }
+}

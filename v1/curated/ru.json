@@ -1,0 +1,26 @@
+{"version":1,"categories":[
+{"id":"ru-news","name":{"tr":"Gündem","en":"Top stories","es":"Actualidad","ar":"أخبار","de":"Nachrichten","fr":"Actualités","it":"Notizie","pt":"Notícias","ru":"Новости"},"count":6,"feeds":[
+{"name":"Русская служба Би-би-си","url":"https://feeds.bbci.co.uk/russian/rss.xml"},
+{"name":"DW","url":"https://rss.dw.com/rdf/rss-ru-all"},
+{"name":"Euronews","url":"https://ru.euronews.com/rss"},
+{"name":"Медуза","url":"https://meduza.io/rss/all"},
+{"name":"Лента.ру","url":"https://lenta.ru/rss/news"},
+{"name":"РБК","url":"https://rssexport.rbc.ru/rbcnews/news/30/full.rss"}
+]},
+{"id":"ru-business","name":{"tr":"Ekonomi","en":"Business","es":"Economía","ar":"اقتصاد","de":"Wirtschaft","fr":"Économie","it":"Economia","pt":"Economia","ru":"Экономика"},"count":1,"feeds":[
+{"name":"Ведомости","url":"https://www.vedomosti.ru/rss/news"}
+]},
+{"id":"ru-sport","name":{"tr":"Spor","en":"Sport","es":"Deportes","ar":"رياضة","de":"Sport","fr":"Sport","it":"Sport","pt":"Esporte","ru":"Спорт"},"count":2,"feeds":[
+{"name":"Чемпионат","url":"https://www.championat.com/rss/news/"},
+{"name":"Sports.ru","url":"https://www.sports.ru/rss/all_news.xml"}
+]},
+{"id":"ru-tech","name":{"tr":"Teknoloji","en":"Technology","es":"Tecnología","ar":"تكنولوجيا","de":"Technik","fr":"Technologie","it":"Tecnologia","pt":"Tecnologia","ru":"Технологии"},"count":3,"feeds":[
+{"name":"Хабр","url":"https://habr.com/ru/rss/news/"},
+{"name":"iXBT","url":"https://www.ixbt.com/export/news.rss"},
+{"name":"3DNews","url":"https://3dnews.ru/news/rss/"}
+]},
+{"id":"ru-science","name":{"tr":"Bilim","en":"Science","es":"Ciencia","ar":"علوم","de":"Wissen","fr":"Sciences","it":"Scienza","pt":"Ciência","ru":"Наука"},"count":2,"feeds":[
+{"name":"N + 1","url":"https://nplus1.ru/rss"},
+{"name":"Naked Science","url":"https://naked-science.ru/feed"}
+]}
+]}

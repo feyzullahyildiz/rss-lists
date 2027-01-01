@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"Becker's Hospital Review – Healthcare News…","url":"https://www.beckershospitalreview.com/feed/"},
+{"name":"Becker's Payer Issues","url":"https://www.beckerspayer.com/feed/"},
+{"name":"FDA – Press Releases","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"},
+{"name":"FDA – What's New","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml"},
+{"name":"Fierce Healthcare","url":"https://www.fiercehealthcare.com/rss/xml"},
+{"name":"Fierce Healthcare – payers","url":"https://www.fiercehealthcare.com/rss/payers/xml"},
+{"name":"Fierce Healthcare – regulatory","url":"https://www.fiercehealthcare.com/rss/regulatory/xml"},
+{"name":"Google News – Medicare Medicaid news","url":"https://news.google.com/rss/search?q=Medicare+Medicaid+news&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – US health insurance","url":"https://news.google.com/rss/search?q=US+health+insurance&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Google News – US healthcare policy","url":"https://news.google.com/rss/search?q=US+healthcare+policy&hl=en-US&gl=US&ceid=US:en"},
+{"name":"Healthcare Dive","url":"https://www.healthcaredive.com/feeds/news/"},
+{"name":"KFF Health News","url":"https://kffhealthnews.org/feed/"},
+{"name":"KFF Health News – Health Industry","url":"https://kffhealthnews.org/topics/health-industry/feed/"},
+{"name":"KFF Health News – Insurance","url":"https://kffhealthnews.org/topics/insurance/feed/"},
+{"name":"KFF Health News – Medicaid","url":"https://kffhealthnews.org/topics/medicaid/feed/"},
+{"name":"KFF Health News – Medicare","url":"https://kffhealthnews.org/topics/medicare/feed/"},
+{"name":"STAT","url":"https://www.statnews.com/feed/"},
+{"name":"STAT – Biotech news","url":"https://www.statnews.com/category/biotech/feed/"},
+{"name":"STAT – Health","url":"https://www.statnews.com/category/health/feed/"},
+{"name":"STAT – Health care policy and public…","url":"https://www.statnews.com/category/politics/feed/"},
+{"name":"STAT – Pharma","url":"https://www.statnews.com/category/pharma/feed/"}
+]}

@@ -1,0 +1,15 @@
+{"version":1,"feeds":[
+{"name":"ABC4 Utah","url":"https://www.abc4.com/feed/"},
+{"name":"Basin Now","url":"https://www.basinnow.com/feed/"},
+{"name":"Deseret News","url":"https://www.deseret.com/rss/latest.rss"},
+{"name":"FOX 13 Utah","url":"https://www.fox13now.com/index.rss"},
+{"name":"Iron County Today","url":"https://ironcountytoday.com/feed/"},
+{"name":"Lehi Free Press","url":"https://lehifreepress.com/feed/"},
+{"name":"Park Record","url":"https://www.parkrecord.com/feed/"},
+{"name":"San Juan Record","url":"https://sjrnews.com/rss.xml"},
+{"name":"Southern Utah News","url":"https://www.sunews.net/blog-feed.xml"},
+{"name":"The Salt Lake Tribune","url":"https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml"},
+{"name":"TownLift, Park City News","url":"https://townlift.com/feed/"},
+{"name":"Utah Breaking News, Top Stories & Sports","url":"https://www.ksl.com/rss/news"},
+{"name":"Utah Money Watch","url":"https://www.utahmoneywatch.com/rss/"}
+]}

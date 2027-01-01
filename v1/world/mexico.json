@@ -1,0 +1,18 @@
+{"version":1,"feeds":[
+{"name":"24 Horas","url":"https://www.24-horas.mx/feed/"},
+{"name":"Actualidad","url":"https://www.marca.com/mx/rss/googlenews/actualidad.xml"},
+{"name":"amerika21 – Mexiko","url":"https://amerika21.de/geo/mexiko/feed"},
+{"name":"Aristegui Noticias","url":"https://editorial.aristeguinoticias.com/feed/"},
+{"name":"El Financiero","url":"https://www.elfinanciero.com.mx/rss"},
+{"name":"El País – Edición México","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/mexico/portada"},
+{"name":"Expansión","url":"https://expansion.mx/rss"},
+{"name":"Financial Times – Mexico","url":"https://www.ft.com/mexico?format=rss"},
+{"name":"Google News – México","url":"https://news.google.com/atom/topics/CAAqKAgKIiJDQkFTRXdvSkwyMHZNR0k1TUY5eUVnWmxjeTAwTVRrb0FBUAE?hl=es-419&gl=MX&ceid=MX%3Aes-419&oc=11"},
+{"name":"La Jornada","url":"https://www.jornada.com.mx/rss/edicion.xml?v=1"},
+{"name":"Lo último","url":"https://www.eleconomista.com.mx/rss/ultimas-noticias"},
+{"name":"Línea Directa","url":"https://lineadirectaportal.com/feed"},
+{"name":"Reforma","url":"https://www.reforma.com/rss/portada.xml"},
+{"name":"unomásuno","url":"https://unomasuno.com.mx/feed/"},
+{"name":"WRadio Mx","url":"https://wradio.com.mx/arc/outboundfeeds/rss/category/nacional/?outputType=xml"},
+{"name":"Xataka México","url":"https://www.xataka.com.mx/index.xml"}
+]}

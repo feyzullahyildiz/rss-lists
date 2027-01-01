@@ -1,0 +1,21 @@
+{"version":1,"feeds":[
+{"name":"Aspen Times","url":"https://aspentimes.com/feed"},
+{"name":"bizjournals.com – Denver Business Journal","url":"https://feeds.bizjournals.com/denver"},
+{"name":"BusinessDen","url":"https://businessden.com/feed"},
+{"name":"CBS News","url":"https://www.cbsnews.com/latest/rss/main"},
+{"name":"Colorado Public Radio","url":"https://cpr.org/feed/"},
+{"name":"Colorado Times Recorder","url":"https://coloradotimesrecorder.com/feed/"},
+{"name":"Denver Westword","url":"https://www.westword.com/feed/"},
+{"name":"Denver7","url":"https://www.denver7.com/index.rss"},
+{"name":"FOX21 News Colorado","url":"https://www.fox21news.com/feed/"},
+{"name":"FOX31 Denver","url":"https://kdvr.com/feed"},
+{"name":"KOAA News5","url":"https://koaa.com/news.rss"},
+{"name":"KRDO","url":"https://krdo.com/feed"},
+{"name":"Local News","url":"https://www.durangoherald.com/feeds/local-news/"},
+{"name":"North Forty News","url":"https://northfortynews.com/feed"},
+{"name":"Sentinel Colorado","url":"https://sentinelcolorado.com/feed"},
+{"name":"Steamboat Pilot & Today","url":"https://steamboatpilot.com/feed"},
+{"name":"Summit Daily","url":"https://summitdaily.com/feed"},
+{"name":"The Colorado Sun","url":"https://coloradosun.com/feed"},
+{"name":"Vail Daily","url":"https://vaildaily.com/feed"}
+]}

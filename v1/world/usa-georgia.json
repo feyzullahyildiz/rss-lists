@@ -1,0 +1,14 @@
+{"version":1,"feeds":[
+{"name":"Atlanta Magazine","url":"https://www.atlantamagazine.com/feed/"},
+{"name":"Atlanta Tribune","url":"https://atlantatribune.com/feed/"},
+{"name":"Capitol Beat","url":"https://capitol-beat.org/feed/"},
+{"name":"Douglas Now","url":"https://douglasnow.com/feed/"},
+{"name":"Flagpole","url":"https://flagpole.com/feed/"},
+{"name":"FOX 5","url":"https://www.fox5atlanta.com/rss/category/local-news"},
+{"name":"Georgia Bulletin","url":"https://georgiabulletin.org/feed/"},
+{"name":"Georgia's Rome","url":"https://romegeorgia.org/feed/"},
+{"name":"GPB","url":"https://www.gpb.org/rss.xml"},
+{"name":"Rough Draft Atlanta","url":"https://roughdraftatlanta.com/feed/"},
+{"name":"SaportaReport","url":"https://saportareport.com/feed/"},
+{"name":"The Current","url":"https://thecurrentga.org/feed/"}
+]}

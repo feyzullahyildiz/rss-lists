@@ -1,0 +1,16 @@
+{"version":1,"feeds":[
+{"name":"AGO News Releases","url":"https://www.atg.wa.gov/newsrss.aspx"},
+{"name":"Cascade PBS","url":"https://www.cascadepbs.org/news/rss/"},
+{"name":"Google News – Bellevue Washington","url":"https://news.google.com/rss/search?q=Bellevue+Washington&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – Redmond Washington","url":"https://news.google.com/rss/search?q=Redmond+Washington&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – Seattle","url":"https://news.google.com/rss/search?q=Seattle&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"Google News – Washington state","url":"https://news.google.com/rss/search?q=Washington+state&hl=en-US&gl=US&ceid=US%3Aen"},
+{"name":"MyNorthwest.com","url":"https://mynorthwest.com/feed"},
+{"name":"News.seattle.gov","url":"https://news.seattle.gov/feed/"},
+{"name":"PubliCola","url":"https://publicola.com/feed"},
+{"name":"Seattle Met","url":"https://www.seattlemet.com/feed"},
+{"name":"Spokesman.com","url":"https://www.spokesman.com/feeds/stories/"},
+{"name":"The Columbian","url":"https://www.columbian.com/feed/"},
+{"name":"The Seattle Times The Seattle Times","url":"https://www.seattletimes.com/feed/"},
+{"name":"The Stranger","url":"https://www.thestranger.com/seattle/Rss.xml"}
+]}

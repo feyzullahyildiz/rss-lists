@@ -1,0 +1,16 @@
+{"version":1,"feeds":[
+{"name":"Buckrail","url":"https://buckrail.com/category/news/feed"},
+{"name":"Carbon County Comet","url":"https://www.carboncountycomet.com/taxonomy/term/23/feed"},
+{"name":"Carbon County Comet – Business","url":"https://www.carboncountycomet.com/taxonomy/term/32/feed"},
+{"name":"Cowboy State Daily","url":"https://cowboystatedaily.com/rss.xml"},
+{"name":"K2 Radio – Casper News","url":"https://k2radio.com/category/local-news/feed"},
+{"name":"KGAB AM 650 – Cheyenne News","url":"https://kgab.com/category/local-news/feed"},
+{"name":"KGAB AM 650 – Wyoming News","url":"https://kgab.com/category/wyoming-news/feed"},
+{"name":"Local Content","url":"https://www.wyomingpublicmedia.org/latest-local-content.rss"},
+{"name":"News Letter Journal","url":"https://newslj.com/rss.xml"},
+{"name":"Oil City News","url":"https://oilcity.news/latest-news/feed"},
+{"name":"Sheridan Media","url":"https://sheridanmedia.com/category/news/feed"},
+{"name":"SweetwaterNOW","url":"https://www.sweetwaternow.com/news/feed"},
+{"name":"The Laramie Reporter","url":"https://laramiereporter.substack.com/feed"},
+{"name":"WyoFile","url":"https://wyofile.com/category/latest-news/feed"}
+]}

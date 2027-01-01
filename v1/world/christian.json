@@ -1,0 +1,23 @@
+{"version":1,"feeds":[
+{"name":"Answers in Genesis","url":"https://answersingenesis.org/dailycontent.xml"},
+{"name":"Assembly of Bishops News","url":"https://www.assemblyofbishops.org/news/rss"},
+{"name":"Bible Gateway's Verse of the Day","url":"http://www.biblegateway.com/votd/get/?format=atom"},
+{"name":"Catholic Online","url":"https://www.catholic.org/xml/rss_news.php"},
+{"name":"CatholicCulture.org","url":"https://feeds.feedburner.com/CatholicWorldNewsFeatureStories"},
+{"name":"CBN News feeds","url":"https://www1.cbn.com/rss-cbn-articles-cbnnews.xml"},
+{"name":"Christian Music","url":"https://www.crosswalk.com/culture/music/rss.xml"},
+{"name":"Christian Today","url":"https://www.christiantoday.com/rss.xml"},
+{"name":"Crux – Catholic Church","url":"http://www.cruxnow.com/tag/catholic-church/feed"},
+{"name":"EWTN News","url":"https://www.catholicnewsagency.com/rss/news.xml"},
+{"name":"OCA News","url":"https://www.oca.org/news/feed"},
+{"name":"RELEVANT","url":"https://relevantmagazine.com/feed/"},
+{"name":"Reporter","url":"https://reporter.lcms.org/feed/"},
+{"name":"RNS","url":"https://religionnews.com/feed/"},
+{"name":"Sojourners Latest Articles","url":"http://feeds.sojo.net/sojourners/blog"},
+{"name":"The Aquila Report","url":"https://theaquilareport.com/feed/"},
+{"name":"The Christian Century","url":"https://www.christiancentury.org/taxonomy/term/44163/feed"},
+{"name":"The Christian Post","url":"https://www.christianpost.com/rss"},
+{"name":"The Daily Register","url":"https://ncregister.com/feeds/general-news.xml"},
+{"name":"USCCB News","url":"https://www.usccb.org/news/rss/index.cfm"},
+{"name":"WELS Daily Devotions","url":"https://wels.net/dev-daily/feed/pt-dev-daily/?redirect=no"}
+]}

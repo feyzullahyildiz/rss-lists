@@ -1,0 +1,15 @@
+{"version":1,"feeds":[
+{"name":"20 Minutes – Football","url":"https://partner-feeds.20min.ch/rss/20minutes/sports/football"},
+{"name":"Football","url":"https://www.lindependant.fr/sport/football/rss.xml"},
+{"name":"franceinfo – Foot","url":"https://www.franceinfo.fr/sports/foot.rss"},
+{"name":"franceinfo – ligue 1","url":"https://france3-regions.franceinfo.fr/sport/football/ligue-1/rss"},
+{"name":"franceinfo – ligue 2","url":"https://france3-regions.franceinfo.fr/sport/football/ligue-2/rss"},
+{"name":"L'Équipe – Foot","url":"https://dwh.lequipe.fr/api/edito/rss?path=/Football/"},
+{"name":"Le Figaro – Football","url":"https://www.lefigaro.fr/rss/figaro_football.xml"},
+{"name":"Le Monde – Football","url":"https://www.lemonde.fr/football/rss_full.xml"},
+{"name":"Le Parisien – Football","url":"https://feeds.leparisien.fr/leparisien/rss/sports/football"},
+{"name":"Libération","url":"https://www.liberation.fr/arc/outboundfeeds/rss/category/sports/football/?outputType=xml"},
+{"name":"RMC Sport – Home Football","url":"https://rmcsport.bfmtv.com/rss/football/"},
+{"name":"Sports.fr","url":"https://www.sports.fr/football/feed"},
+{"name":"Sud Ouest – Football","url":"https://www.sudouest.fr/sport/football/rss.xml"}
+]}
